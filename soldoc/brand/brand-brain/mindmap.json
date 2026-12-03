@@ -1,0 +1,17 @@
+{
+  "title": "BaseCamp CamSur Brand Brain",
+  "root_title": "BaseCamp CamSur",
+  "tagline": "Train. Transform. Thrive.",
+  "background": "#f2efe8",
+  "root_color": "#151713",
+  "root_text": "#c6f432",
+  "branches": [
+    {"name": "1  Project", "color": "#31352d", "leaves": ["Claude Project: BaseCamp CamSur Brand Brain", "Pre-launch; exact existing prices approved and published", "27 Nov briefing = plan; 2 Dec owner corrections = commercial terms", "25 open items; 6 resolved decisions retained"]},
+    {"name": "System (read first)", "color": "#555d45", "leaves": ["Coached gym + recovery; camps and stays in phase 2", "At launch: classes, open gym, outdoor loop, sauna, ice bath", "Planned: plunge pools, hyperbaric, cryo, NAD+, events", "HYROX-style and CrossFit-style: no affiliation"]},
+    {"name": "2  Brand kit", "color": "#151713", "leaves": ["Crest logo: white on site, green with ribbon", "Ink #151713, Bone #f2efe8, Olive #555d45, Signal #c6f432", "Gretaros caps, Poppins nav, Geist body", "Label every AI image and concept render"]},
+    {"name": "3  Voice rules", "color": "#617861", "leaves": ["Plain, direct, energetic; English + Taglish", "Locked: Train. Transform. Thrive.", "Locked: Southeast Asia's Performance Playground.", "Never: official HYROX, world-class, now open"]},
+    {"name": "4  Brand DNA", "color": "#dedad1", "leaves": ["Who: local athletes, Manila weekenders, travellers", "Problem: training, recovery and stay are split", "Solve: train and recover in one place in Pili", "Proof: build, bilingual site and published prices; no operating proof yet"]},
+    {"name": "Knowledge", "color": "#31352d", "leaves": ["05 Design benchmark: Thanyapura (never named)", "2 Dec round 3: 94/150; rank 8 of 13; 7 of 15 targets met", "1 Dec: frozen 73/150 baseline and competitor evidence", "06 Claims: health, trademarks, privacy, labels"]},
+    {"name": "5  Create", "color": "#c6f432", "leaves": ["Founding: Php 3,150 for first 6 paid months; cap 100", "Camp package page (phase 2)", "First-visit guide and race guides", "Image briefs", "Copy review against 02, 04, 06"]}
+  ]
+}

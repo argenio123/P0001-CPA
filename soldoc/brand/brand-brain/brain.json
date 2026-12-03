@@ -1,0 +1,279 @@
+{
+  "brand": "BaseCamp CamSur",
+  "slug": "basecamp",
+  "project_root": "../../..",
+  "built": "2026-12-02",
+  "updated": "2026-12-02",
+  "status": "pre-launch",
+  "read_order": [
+    "04-the-basecamp-system.md",
+    "01-brand-kit.md",
+    "02-voice-rules.md",
+    "03-brand-dna.md",
+    "05-thanyapura-design-reference.md",
+    "06-claims-and-compliance.md"
+  ],
+  "authorities": {
+    "identity": "basecamp_FE/src/app/globals.css",
+    "claims": "basecamp_FE/src/content/defaults.ts",
+    "plan": "soldoc/BaseCamp-Governor-Briefing-27Nov-updated.pdf",
+    "calendar": "soldoc/BaseCamp-Governor-Briefing-27Nov-updated.pdf",
+    "commercial_terms": "soldoc/brand/brand-brain/brain.json",
+    "benchmark": "soldoc/benchmark/BaseCamp-Site-Benchmark-Remediation-2Dec-data.json"
+  },
+  "authority_notes": {
+    "identity": "Last resort: shipped tokens (globals.css, fonts.ts) and logos in basecamp_FE/public/images/brand/. No brand book in the repo.",
+    "claims": "Current basecamp_FE working-tree content and data, using each item's availability flag (at-launch / planned / phase-2).",
+    "plan": "The 27 Nov briefing remains the plan authority. Owner correction R1 on 2026-12-02 supersedes its pending status for the exact existing price list only.",
+    "calendar": "No opening date exists. Step 1 -> 2 -> 3 sequence only.",
+    "commercial_terms": "Owner corrections R1 and R2 in this manifest: existing prices are approved/published; founding is 30% off for the first six paid months, capped at 100.",
+    "benchmark": "The final 2 Dec remediation dataset is the current BaseCamp code assessment: 84/150, with 5 of 15 requested dimension targets met. The immutable 1 Dec dataset remains the frozen competitor and pre-remediation baseline."
+  },
+  "branch": "dev",
+  "sources": {
+    "current": [
+      {
+        "path": "soldoc/benchmark/BaseCamp-Site-Benchmark-Rerated-2Dec-r3-data.json",
+        "what": "Round 3 re-rate 2 Dec 2026: 94/150, rank 8 of 13, 7 of 15 targets met, owner approvals and Proposed facts applied",
+        "status": "current",
+        "authority": "benchmark",
+        "internal": true
+      },
+      {
+        "path": "soldoc/brand/brand-brain/brain.json",
+        "what": "Owner corrections recorded 2 Dec 2026: published price list and exact founding offer",
+        "status": "current",
+        "authority": "commercial terms",
+        "internal": true
+      },
+      {
+        "path": "soldoc/BaseCamp-Governor-Briefing-27Nov-updated.pdf",
+        "what": "Governor briefing 27 Nov 2026: Step 1 and 2 approval request and calendar sequence",
+        "status": "current for plan and calendar; its pending price status is superseded by owner correction R1",
+        "authority": "plan, calendar",
+        "internal": true
+      },
+      {
+        "path": "soldoc/BaseCamp-Progress-Report.pdf",
+        "what": "Progress report 27 Nov 2026: 49 of 61 tasks",
+        "status": "current",
+        "internal": true
+      },
+      {
+        "path": "soldoc/benchmark/BaseCamp-Site-Benchmark-Remediation-2Dec-data.json",
+        "what": "Final BaseCamp remediation assessment dated 2 Dec 2026: 84/150 and 5 of 15 requested dimension targets met; competitor evidence remains frozen from 1 Dec",
+        "status": "superseded for BaseCamp scores by the round 3 re-rate",
+        "authority": "benchmark",
+        "internal": true
+      },
+      {
+        "path": "soldoc/brand/brand-brain/_sources/2026-12-01-site-benchmark-report.json",
+        "what": "Immutable site benchmark data 1 Dec 2026 (Thanyapura reference, 12 other sites, fixes, owner decisions, Philippine market)",
+        "status": "frozen historical baseline and competitor evidence",
+        "internal": true
+      },
+      {
+        "path": "soldoc/BaseCamp-Combined-Reports.pdf",
+        "what": "Combined website reports 26 Nov 2026",
+        "status": "current, only the benchmark method, top-10 rationale and navbar/homepage recommendations",
+        "internal": true
+      },
+      {
+        "path": "soldoc/BaseCamp-Governor-Briefing.pdf",
+        "what": "Governor briefing 26 Nov 2026",
+        "status": "current, only the 'Winning the market' before/at/after-opening sequence and measures of success (page 3)",
+        "internal": true
+      },
+      {
+        "path": "basecamp_FE/src/content/defaults.ts",
+        "what": "Site content: published offer, prices, availability flags",
+        "status": "current working tree audited 2 Dec 2026",
+        "authority": "claims"
+      },
+      {
+        "path": "basecamp_FE/src/data/brand.ts",
+        "what": "Brand constants: tagline, positioning, address",
+        "status": "current"
+      },
+      {
+        "path": "basecamp_FE/src/data/facilities.ts",
+        "what": "Facility design intent and availability",
+        "status": "current"
+      },
+      {
+        "path": "basecamp_FE/src/data/about.ts",
+        "what": "About copy: vision, problem, pillars",
+        "status": "current"
+      },
+      {
+        "path": "basecamp_FE/src/data/visit.ts",
+        "what": "Visit and camps copy",
+        "status": "current"
+      },
+      {
+        "path": "basecamp_FE/src/app/globals.css",
+        "what": "Colour and UI tokens",
+        "status": "current",
+        "authority": "identity"
+      },
+      {
+        "path": "basecamp_FE/src/app/fonts.ts",
+        "what": "Display face (Gretaros)",
+        "status": "current"
+      },
+      {
+        "path": "basecamp_FE/public/images/brand/basecamp-camsur-logo-white.png",
+        "what": "Logo (on-site crest)",
+        "status": "current"
+      },
+      {
+        "path": "basecamp_FE/src/i18n/fil/GLOSSARY.md",
+        "what": "Filipino term choices",
+        "status": "current, except item 1 price note"
+      }
+    ],
+    "superseded": [
+      {
+        "path": "soldoc/BaseCamp-Governor-Briefing.pdf",
+        "replaced_by": "soldoc/BaseCamp-Governor-Briefing-27Nov-updated.pdf",
+        "note": "prices, task counts and scores only; market sequence still current"
+      },
+      {
+        "path": "soldoc/BaseCamp-Combined-Reports.pdf",
+        "replaced_by": "soldoc/brand/brand-brain/_sources/2026-12-01-site-benchmark-report.json",
+        "note": "scores, progress, competitor set and founding cap 50-150 only"
+      },
+      {
+        "path": "soldoc/BaseCamp-Governor-Briefing-27Nov.pdf",
+        "replaced_by": "soldoc/BaseCamp-Governor-Briefing-27Nov-updated.pdf",
+        "note": "byte-identical duplicate (same MD5)"
+      }
+    ],
+    "not_sources": [
+      "new_basecamp/",
+      "wt_backup/"
+    ]
+  },
+  "never_print": [
+    "Thanyapura",
+    "Tiger Muay Thai",
+    "Unit 27",
+    "Body Factory",
+    "Wanderlust Fitness",
+    "CrossFit Wanderlust",
+    "Club La Santa",
+    "Playitas",
+    "Othership",
+    "Third Space",
+    "OMMO Athletica",
+    "Fitness First",
+    "Anytime Fitness",
+    "Cedo Wellness",
+    "Gold's Gym",
+    "Remedy Place",
+    "Equinox",
+    "1Rebel",
+    "Barry's",
+    "SoulCycle",
+    "Psycle",
+    "Bay Club",
+    "Life Time",
+    "F45",
+    "Solidcore",
+    "Orangetheory",
+    "David Lloyd",
+    "SHA Wellness",
+    "Lanserhof"
+  ],
+  "banned_phrases": [
+    "official HYROX",
+    "HYROX partner",
+    "HYROX affiliate",
+    "HYROX training club",
+    "CrossFit affiliate",
+    "CrossFit box",
+    "official partner",
+    "endorsed by",
+    "world-class",
+    "Most popular",
+    "now open",
+    "all under one roof",
+    "guaranteed results",
+    "cures",
+    "heals",
+    "detox",
+    "pain relief",
+    "cellular regeneration",
+    "Philippines' first",
+    "Southeast Asia's first",
+    "Get a Book",
+    "Compete every week"
+  ],
+  "locked_lines": [
+    "Train. Transform. Thrive.",
+    "Southeast Asia's Performance Playground.",
+    "Train hard. Recover deeper. Live outdoors."
+  ],
+  "public_paths": [
+    "basecamp_FE/src/content",
+    "basecamp_FE/src/data",
+    "basecamp_FE/src/i18n"
+  ],
+  "corrections": [
+    {
+      "id": "R1",
+      "date": "2026-12-02",
+      "rule": "Every exact price already present in the current BaseCamp price list is approved and may be described as a published rate. Keep the published amount, currency, unit, inclusion and availability together; do not invent or silently alter a price.",
+      "replaces": "The 27 Nov briefing and BrandBrain rule that treated the existing price list as Proposed pending approval.",
+      "banned_phrases_added": []
+    },
+    {
+      "id": "R2",
+      "date": "2026-12-02",
+      "rule": "The founding offer is 30% off the published Php 4,500 Athlete monthly rate: Php 3,150 for each of the member's first six paid membership months, capped at 100 founding members. No lifetime alumni rate is approved.",
+      "replaces": "The unresolved six-month-versus-lifetime founding-offer conflict.",
+      "banned_phrases_added": [
+        "lifetime alumni rate"
+      ]
+    },
+    {
+      "id": "R3",
+      "date": "2026-12-02",
+      "rule": "Operating facts no source gives may be shown only as the owner-requested PROPOSED drafts, labelled \"Proposed\" (Filipino \"Panukala\") in the same line and never in structured data, until the owner confirms them. Proposed values (2 Dec 2026, awaiting owner sign-off; single source `basecamp_FE/src/data/proposed.ts`, timetable and events in `basecamp_FE/src/content/defaults.ts`): opening day Sat 6 Mar 2027; hours Mon-Fri 5:00 AM-10:00 PM, Sat-Sun 6:00 AM-8:00 PM (recovery Mon-Fri 7:00 AM-9:00 PM, Sat-Sun 8:00 AM-7:00 PM; outdoor daily 5:00 AM-6:30 PM; coach on the floor Mon-Fri 6-10 AM and 4-9 PM, Sat-Sun 7 AM-12 PM); closures Good Friday, Christmas Day, New Year's Day; a 23-session week with class sizes (stations 12, group 16, Foundations 8, simulation 20); dated events (Founders Workout 6 Mar, Friday Night Lights weekly from 12 Mar, Opening Race 27 Mar, monthly time trial from 4 Apr, Night Games from 24 Apr; members free, non-members the day-pass price); camps 15-16 May and 7-11 Jun 2027 with 16 places; membership terms pending legal review; ages 16+ (13-15 in Foundations with a guardian), 18+ for sauna and ice bath; recovery settings; first-aid and CPR certified staff.",
+      "replaces": "The rule that opening date, hours, class times, capacity, event and camp dates must read \"to be announced\".",
+      "banned_phrases_added": []
+    },
+    {
+      "id": "R4",
+      "date": "2026-12-02",
+      "rule": "Villa Del Rey may be named publicly as BaseCamp's partner stay and shuttle for camps. Station classes run 45-60 minutes (confirmed). Camps take enquiries only; no online deposit.",
+      "replaces": "Open items 8 (Villa Del Rey) and the planned-length label on station classes.",
+      "banned_phrases_added": []
+    }
+  ],
+  "agents": [],
+  "agents_proposed": [
+    {
+      "name": "basecamp-brand-guardian",
+      "role": "Voice, claims, names, visual rules, image labels, never-print; owns 00-03"
+    },
+    {
+      "name": "basecamp-business-analyst",
+      "role": "Brain matches the Governor briefings, approved prices, opening date and any future plan"
+    },
+    {
+      "name": "basecamp-buyer-advocate",
+      "role": "Reviews pages and offers as the three buyer groups in 03 would"
+    },
+    {
+      "name": "basecamp-coach-programmer",
+      "role": "HYROX-style and CrossFit-style programming, class formats, levels, safe progressions"
+    },
+    {
+      "name": "basecamp-recovery-safety-reviewer",
+      "role": "Sauna, cold exposure and planned advanced therapies: screening, safety and health-claim wording"
+    }
+  ],
+  "open_items": 24,
+  "resolved_items": 7
+}

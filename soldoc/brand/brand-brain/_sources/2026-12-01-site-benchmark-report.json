@@ -1,0 +1,1734 @@
+{
+ "meta": {
+  "title": "BaseCamp Site Benchmark",
+  "lede": "The BaseCamp CamSur website (pre-launch build) compared with Thanyapura Phuket and 11 other training, recovery and sports-travel sites, three of them Philippine: how it scores, which pages and buyer facts it is missing, and exactly what to change on which page.",
+  "run_note": "Research run 1 December 2026. BaseCamp is not live, so it was read from the code in <code>basecamp/</code> and a local production build. Every competitor was read live on the same day."
+ },
+ "dimensions": [
+  {
+   "name": "First screen",
+   "desc": "what the visitor sees and understands in the first screen"
+  },
+  {
+   "name": "Programmes explained",
+   "desc": "what you can train, for whom, levels, what a session looks like"
+  },
+  {
+   "name": "Facilities presentation",
+   "desc": "real photos, specs, zones, video or tours"
+  },
+  {
+   "name": "Pricing",
+   "desc": "prices shown (day pass, membership, packages), what is included and excluded"
+  },
+  {
+   "name": "Lead paths and booking",
+   "desc": "how a visitor books, pays, joins or enquires"
+  },
+  {
+   "name": "Schedule and availability",
+   "desc": "timetable with real times, spots left, opening hours"
+  },
+  {
+   "name": "Travel and stay",
+   "desc": "camps or packages for visitors, accommodation, getting there"
+  },
+  {
+   "name": "Trust and proof",
+   "desc": "real photos, coach profiles, reviews, results, partners, safety"
+  },
+  {
+   "name": "Recovery and wellness",
+   "desc": "recovery menu explained, with details and prices"
+  },
+  {
+   "name": "Community and events",
+   "desc": "events calendar with real dates, competitions, social side"
+  },
+  {
+   "name": "Content depth",
+   "desc": "guides, FAQ, blog, first-visit info, policies"
+  },
+  {
+   "name": "Visual design",
+   "desc": "typography, imagery and polish"
+  },
+  {
+   "name": "Navigation",
+   "desc": "menus and page structure"
+  },
+  {
+   "name": "Mobile",
+   "desc": "phone layout and usability"
+  },
+  {
+   "name": "Brand story",
+   "desc": "a clear reason to choose this place"
+  }
+ ],
+ "sites": [
+  {
+   "k": "basecamp",
+   "name": "BaseCamp CamSur",
+   "url": "code build (not live)",
+   "scores": [
+    7,
+    5,
+    5,
+    6,
+    4,
+    2,
+    4,
+    2,
+    5,
+    2,
+    5,
+    7,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "k": "thanyapura",
+   "name": "Thanyapura Phuket",
+   "url": "thanyapura-phuket.com",
+   "scores": [
+    6,
+    7,
+    7,
+    7,
+    5,
+    6,
+    7,
+    7,
+    6,
+    6,
+    6,
+    6,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "k": "tiger",
+   "name": "Tiger Muay Thai",
+   "url": "tigermuaythai.com",
+   "scores": [
+    6,
+    8,
+    6,
+    9,
+    8,
+    8,
+    9,
+    7,
+    6,
+    7,
+    9,
+    5,
+    6,
+    5,
+    8
+   ]
+  },
+  {
+   "k": "unit27",
+   "name": "Unit 27",
+   "url": "unit-27.com",
+   "scores": [
+    9,
+    8,
+    4,
+    9,
+    6,
+    8,
+    4,
+    7,
+    5,
+    5,
+    4,
+    9,
+    8,
+    8,
+    7
+   ]
+  },
+  {
+   "k": "bodyfactory",
+   "name": "Body Factory Bali",
+   "url": "bodyfactorybali.com",
+   "scores": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    7,
+    6,
+    7,
+    6,
+    6,
+    8,
+    7,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "k": "wanderlust",
+   "name": "Wanderlust Fitness Village",
+   "url": "wanderlustfitnessvillage.com",
+   "scores": [
+    7,
+    7,
+    8,
+    8,
+    7,
+    7,
+    9,
+    5,
+    6,
+    4,
+    3,
+    6,
+    6,
+    6,
+    8
+   ]
+  },
+  {
+   "k": "lasanta",
+   "name": "Club La Santa",
+   "url": "clublasanta.com",
+   "scores": [
+    6,
+    8,
+    8,
+    4,
+    4,
+    8,
+    6,
+    6,
+    5,
+    9,
+    6,
+    6,
+    8,
+    6,
+    8
+   ]
+  },
+  {
+   "k": "playitas",
+   "name": "Playitas",
+   "url": "playitas.net",
+   "scores": [
+    6,
+    6,
+    7,
+    5,
+    6,
+    9,
+    7,
+    5,
+    3,
+    7,
+    7,
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "k": "othership",
+   "name": "Othership",
+   "url": "othership.us",
+   "scores": [
+    7,
+    8,
+    8,
+    6,
+    8,
+    5,
+    2,
+    6,
+    9,
+    7,
+    9,
+    8,
+    8,
+    7,
+    8
+   ]
+  },
+  {
+   "k": "thirdspace",
+   "name": "Third Space",
+   "url": "thirdspace.london",
+   "scores": [
+    6,
+    7,
+    9,
+    8,
+    6,
+    8,
+    2,
+    7,
+    8,
+    4,
+    8,
+    8,
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "k": "ommo",
+   "name": "OMMO Athletica (Manila)",
+   "url": "ommoathletica.com",
+   "scores": [
+    7,
+    8,
+    4,
+    9,
+    9,
+    9,
+    2,
+    7,
+    2,
+    3,
+    6,
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "k": "fitnessfirst",
+   "name": "Fitness First PH",
+   "url": "fitnessfirst.com/ph",
+   "scores": [
+    6,
+    6,
+    5,
+    7,
+    7,
+    3,
+    3,
+    5,
+    4,
+    4,
+    7,
+    6,
+    7,
+    6,
+    5
+   ]
+  },
+  {
+   "k": "cwc",
+   "name": "CWC / VisitCamSur (Pili)",
+   "url": "book.visitcamsur.com",
+   "scores": [
+    5,
+    4,
+    4,
+    7,
+    7,
+    3,
+    9,
+    4,
+    3,
+    3,
+    7,
+    6,
+    6,
+    5,
+    6
+   ]
+  }
+ ],
+ "summary": {
+  "gaps": [
+   {
+    "title": "Nothing can be timed or booked yet.",
+    "text": "Opening hours, all 24 timetable sessions, every coach and every spot count read \"TBA\", and the timetable is a randomly generated sample week. Paying ends on a page that tells visitors to \"Add the PayMongo or PayPal keys\". Every site scoring 8 or more here (Playitas, Unit 27, Tiger, Club La Santa, Third Space) shows real times, coaches and, at the best, spots left."
+   },
+   {
+    "title": "There is no proof the place is real.",
+    "text": "There are no coaches, reviews or real photos, and the people section in the content is empty. Hyperbaric, plunge pools and the yoga studio are shown as finished rooms although the data marks them planned, and photos of a finished gym appear unlabelled in the social gallery. Competitors prove themselves with named coaches, ratings, dated events and measured specs."
+   },
+   {
+    "title": "A traveller cannot buy a trip.",
+    "text": "The camps page has no price, dates, inclusions or stay. Camp prices exist only as wide ranges on the price guide, and the transport options are in the data but never shown. Tiger Muay Thai, Wanderlust and Thanyapura sell priced packages with rooms, transfers and an itemised \"included\" list."
+   }
+  ],
+  "strengths": "BaseCamp's strengths are real. It prices almost everything in pesos with a US dollar figure, which is more than Thanyapura, Club La Santa or Playitas publish. Every AI image and render is honestly labelled. It has a full Filipino version, which only Unit 27, Club La Santa and Playitas match with a second language. The first screen says what it is, where it is and that it is being built. A privacy notice and form consent written for the Data Privacy Act are already in place. In the Philippine market it has an opening no local site fills: coached HYROX-style training, recovery and stays in one place, with published prices and a Filipino version."
+ },
+ "improve_intro": "One card per weak area. File paths are relative to <code>basecamp/</code>. Actions marked <strong>(owner)</strong> need a fact or decision from the BaseCamp team first; the rest can be done now.",
+ "improve": [
+  {
+   "d": 5,
+   "target": 7,
+   "now": "\"Opening hours to be announced\" everywhere. The timetable shows 24 sessions from a seeded random generator, each with time, coach, duration and spots \"TBA\" (<code>src/content/defaults.ts:57-81</code>).",
+   "acts": [
+    "<strong>(owner)</strong> Set opening hours per zone and real class times, then mark the sessions \"Open\" in the admin.",
+    "Until then, title the timetable \"Sample week: times confirmed before opening\" instead of presenting it as a bookable week.",
+    "Show on every timetable cell: time, class, coach, zone, level and spots left (the spots feature already exists; it needs a <code>capacity</code>).",
+    "Add written booking rules: booking window, late-cancel cut-off, waitlist, as Third Space does on /booking-rules/.",
+    "Add an hours table with a \"planned closures\" column on /visit, as Thanyapura does on /facilities-availability/."
+   ],
+   "ref": "Playitas 9 (class shop with spots left), Unit 27 8 (#timetable, \"on now / next up\"), Tiger 8 (/training-schedule), Club La Santa 8"
+  },
+  {
+   "d": 7,
+   "target": 6,
+   "now": "<code>coaches: [], partners: [], testimonials: []</code> (<code>src/content/defaults.ts:577</code>). No real photos. The contact phone equals the example in the admin help text (<code>src/content/editor-schema.ts:149</code>).",
+   "acts": [
+    "<strong>(owner)</strong> Add coach profiles with credentials and a photo; the carousel component already exists.",
+    "Add dated construction photos to /about/the-build. Real progress is proof that renders cannot give.",
+    "Label or replace the photos of a finished gym in the social gallery (<code>src/content/defaults.ts:590-612</code>): they sit outside the folders the label rule checks (<code>src/components/ui/ai-image.ts</code>), so they show with no label although BaseCamp is not built.",
+    "Remove \"Most popular\" from the Athlete tier until there are members (<code>src/content/defaults.ts:213</code>).",
+    "Back or soften \"The Philippines' first integrated sports, fitness &amp; wellness destination\" (<code>src/app/page.tsx:111-113</code>).",
+    "<strong>(owner)</strong> Confirm the real phone number and the operator's legal name (shown as \"to be confirmed\" on /privacy)."
+   ],
+   "ref": "Tiger 7, Unit 27 7 (#coaches with per-coach rates), Third Space 7, Body Factory 7"
+  },
+  {
+   "d": 9,
+   "target": 6,
+   "now": "Eight recurring formats, all \"Planned\". No event has a date, and the calendar component is not used on any page. The page heading says \"Compete every week\" (<code>src/app/schedule/events/page.tsx:28</code>).",
+   "acts": [
+    "Change the heading to match the status until the first event is set (for example \"Events start when we open\").",
+    "<strong>(owner)</strong> Set the first dated events: opening day, a launch race, a first HYROX-style simulation.",
+    "When dates exist, show the event list (<code>EventRow</code> in <code>src/components/schedule/EventCards.tsx</code>) with date, time, what is included and the ticket price, as Tiger's BBQ Beatdown posts do.",
+    "Turn /about/the-build into a dated log of what is open and what is not yet, modelled on Club La Santa /renovation."
+   ],
+   "ref": "Club La Santa 9 (/events: 29 dated camps and races), Othership 7, Tiger 7"
+  },
+  {
+   "d": 4,
+   "target": 7,
+   "now": "A booking request form, a footer signup, phone, email and WhatsApp. But several buttons go to the wrong place, and paying ends in a developer message.",
+   "acts": [
+    "Replace the developer message on /pay with a visitor message and a link to the request form (<code>src/app/pay/page.tsx:152</code>).",
+    "Put an enquiry form back on /contact that reads <code>?interest=</code>, or relabel \"General inquiry\" and \"Inquire\" as \"Email or WhatsApp us\" (<code>src/app/classes/styles/[slug]/page.tsx:93</code>, <code>src/components/membership/FromPrices.tsx:74</code>).",
+    "Add the 8 station classes to the booking form's class list, so \"Request this class\" keeps the class (<code>src/app/schedule/book/page.tsx:46</code>).",
+    "Point \"Become an early member\" on /about/design and /about/the-build to /membership/founding, not /contact.",
+    "Point the price guide's \"Need help choosing? Talk to us\" to /contact, not the plans (<code>src/app/membership/price-guide/page.tsx:32</code>).",
+    "Show a reply promise after every form (\"we reply within 24 hours; if not, WhatsApp us\"), and add a Messenger link, the channel most Filipino buyers use."
+   ],
+   "ref": "Tiger 8 (/booking cart), Body Factory 8 (/classes, spots and waitlist), Othership 8 (a Book button per session)"
+  },
+  {
+   "d": 6,
+   "target": 7,
+   "now": "/visit has the address, map and \"Fly into Naga or Legazpi. Drive to Pili.\" The flights, car rental, van and shuttle options are in <code>src/data/visit.ts:30-35</code> but not shown. /visit/camps has no prices, dates or stay.",
+   "acts": [
+    "Show the getting-there options on /visit (<code>src/app/visit/page.tsx:53</code> uses only the title).",
+    "Rebuild /visit/camps as a package page: who it is for, 3 priced tiers, a comparison table, one \"included in every package\" list, then a short enquiry form (Thanyapura /package/fitness-package/).",
+    "Add a \"What a week in Pili costs\" block: lodging range, tricycle and jeepney fares, meals, airport pickup by group size (Tiger /about/training-camp-expected-expenses-budget).",
+    "<strong>(owner)</strong> Confirm whether the Villa Del Rey stay and shuttle can be named, and the first camp dates."
+   ],
+   "ref": "Tiger 9 (/prices, /booking), Wanderlust 9 (/retreats, dated departures), Thanyapura 7"
+  },
+  {
+   "d": 1,
+   "target": 7,
+   "now": "Eight HYROX-style station pages with a 4-block session outline. The core offers in the price list (coached group class, Foundations on-ramp, open gym, running loop) have no page; they redirect to /classes (<code>next.config.ts:82-98</code>).",
+   "acts": [
+    "Add a \"Start here\" Foundations section for beginners on /classes, with what the first session looks like.",
+    "Give each class a duration, level and intensity line (Unit 27's \"Medium to Pain cave\" scale) in <code>src/data/workout-types.ts</code>.",
+    "Remove \"Every station has a weekly coached class\" (<code>src/data/workout-types.ts:142</code>) until the timetable shows those classes.",
+    "Describe the coached group class and open gym somewhere a visitor can find them, since they are what most members will buy."
+   ],
+   "ref": "Unit 27 8 (#classes), Tiger 8 (/training/hyrox), Othership 8"
+  },
+  {
+   "d": 2,
+   "target": 7,
+   "now": "Fourteen honestly labelled renders, a render walkthrough video and an annotated floor plan. No equipment list, no measured specs. Planned rooms are shown as built.",
+   "acts": [
+    "Add a spec line per zone with real numbers: ergs, sleds, rig size, running-loop length, sauna capacity, plunge temperature (<code>src/data/facilities.ts</code>).",
+    "Mark each planned room \"Planned\": the hyperbaric chamber (<code>src/data/facilities.ts:284</code>), plunge pools and yoga studio, as the data already marks them.",
+    "Settle \"Dedicated outdoor training facility\" (<code>src/content/defaults.ts:330</code>) against \"All under one roof\" (<code>src/app/facilities/training/page.tsx:36</code>).",
+    "<strong>(owner)</strong> Replace renders with real photos room by room as each room is finished."
+   ],
+   "ref": "Third Space 9 (/clubs/canary-wharf/), Wanderlust 8 (/gym), Club La Santa 8 (/sports-facilities)"
+  },
+  {
+   "d": 8,
+   "target": 8,
+   "now": "A full recovery price list, but /facilities/recovery shows only 5 renders with one line each. Planned items (hyperbaric ₱3,500, cryotherapy ₱1,500, NAD+ ₱2,800) carry no \"Planned\" badge on the price guide, and the medical disclaimer appears only inside the booking form.",
+   "acts": [
+    "Show \"Planned\" per item on the price guide; the badge now appears only when a whole block shares one status (<code>src/components/membership/pricing.ts:135-137</code>).",
+    "Pass the medical disclaimer to the price guide (<code>src/app/membership/price-guide/page.tsx:35</code> has no <code>disclaimer</code> prop).",
+    "Publish a starter contrast circuit with numbers: sauna minutes, plunge minutes, rest, rounds and temperatures (Othership /experience).",
+    "Tie recovery to training (\"free on training days\") as Unit 27 does, and add a recovery-only pass as Body Factory does with Bronze.",
+    "Add a safety box: who should not use sauna or cold plunge, the minimum age, staff trained for fainting."
+   ],
+   "ref": "Othership 9 (/experience, /first-timers), Third Space 8 (/recovery-spa/recovery-membership/)"
+  },
+  {
+   "d": 10,
+   "target": 7,
+   "now": "Eight FAQs, two of them \"will be published before opening\". Station guides and a long privacy notice. No first-visit guide, no policies, no articles.",
+   "acts": [
+    "Group the FAQ (Visiting, Booking, Facilities, Classes) and answer with numbers, as Playitas does in 37 questions.",
+    "Add a first-visit guide: five numbered steps, what to bring, health questions.",
+    "<strong>(owner)</strong> Publish cancellation, freeze and refund terms (now \"to be confirmed\" in <code>src/app/terms/page.tsx:120</code>).",
+    "Start HYROX race guides for Asian races (Manila, Singapore, Jakarta), as Body Factory does with about 25 posts.",
+    "Add <code>llms.txt</code> and put the 16 class pages in the sitemap (<code>src/content/sitemap.ts:91</code>)."
+   ],
+   "ref": "Othership 9, Tiger 9 (/about/faq-muay-thai-training-camp), Body Factory 8"
+  },
+  {
+   "d": 3,
+   "target": 8,
+   "now": "Prices for nearly everything, in pesos and dollars. But they are marked \"Proposed rates\", the founding terms differ between pages, and some buttons buy the wrong item.",
+   "acts": [
+    "Add a \"How long are you training with us?\" picker: day ₱800, week, 2 weeks, month, each with \"₱X a day\" (Unit 27 #prices).",
+    "Explain why the ₱3,500 open-gym Monthly Pass (all hours) costs more than ₱2,500 Local Basic (staffed hours), or align them (<code>src/content/defaults.ts:212</code>, <code>:228</code>).",
+    "Rename the price guide button \"Get a Book\" (<code>src/components/membership/FromPrices.tsx:33-39</code>) to \"Choose\" or \"Book\".",
+    "Let the day-pass card buy the weekend pass too; \"Purchase\" now buys only the ₱650 standard pass (<code>src/components/membership/LaunchPromos.tsx:69</code>).",
+    "<strong>(owner)</strong> Pick one founding offer. One page says \"30% off for your first six months, or a lifetime alumni rate\" and another says only six months (<code>src/content/defaults.ts:287</code> vs <code>src/components/membership/LaunchPromos.tsx:58-61</code>)."
+   ],
+   "ref": "Unit 27 9, Tiger 9 (/prices), Body Factory 8, Third Space 8"
+  },
+  {
+   "d": 13,
+   "target": 7,
+   "now": "Viewport set, 279 width rules and a dedicated phone menu. Not tested on a phone in this run. The home hero is a 9.8 MB video.",
+   "acts": [
+    "Take phone-width screenshots of every page before launch, including the offer pop-up and the booking steps.",
+    "Ship the vertical home video already on the follow-up list, and check the hero does not load the full desktop video on phones."
+   ],
+   "ref": "Unit 27 8"
+  },
+  {
+   "d": 14,
+   "target": 7,
+   "now": "Clear line (\"Train. Transform. Thrive.\"), a typical-gym comparison and Why CamSur. The fuller vision and the reasons to choose BaseCamp in the content (<code>src/content/defaults.ts:337-347</code>, <code>:559-569</code>) are never shown.",
+   "acts": [
+    "Show the vision and differentiators on /about.",
+    "Back each claim with a number or a named fact (zone sizes, distance from Naga airport, the freshwater lakes)."
+   ],
+   "ref": "Tiger 8, Othership 8, Wanderlust 8, Club La Santa 8"
+  }
+ ],
+ "pages": {
+  "intro": "BaseCamp has 23 public pages in English and Filipino. These are the pages the competitors have and BaseCamp does not, ranked by how much each one costs in lost visitors.",
+  "items": [
+   {
+    "tier": 1,
+    "name": "Camp packages",
+    "path": "/visit/camps (rebuild)",
+    "why": "Travellers are one of the three buyer groups, and nothing on the site lets them see a price, a date or what is included.",
+    "has": [
+     "Who it is for",
+     "3 priced tiers (for example 2, 5 and 7 days)",
+     "Comparison table",
+     "\"Included in every package\" list",
+     "Dates and spots",
+     "Enquiry or deposit form"
+    ],
+    "refs": "Thanyapura /package/fitness-package/, Wanderlust /retreats, Tiger /prices"
+   },
+   {
+    "tier": 1,
+    "name": "First visit",
+    "path": "/visit/first-visit",
+    "why": "Beginners and visitors need to know what happens when they walk in. No BaseCamp page says it.",
+    "has": [
+     "Five numbered steps",
+     "What to bring",
+     "Health questions and minimum age",
+     "Where to park, where to change"
+    ],
+    "refs": "Othership /first-timers, Unit 27 #visit"
+   },
+   {
+    "tier": 1,
+    "name": "Booking rules and policies",
+    "path": "/membership/policies",
+    "why": "Cancellation, freeze and refund terms are \"to be confirmed\", and buyers will not pay without them.",
+    "has": [
+     "Cancellation window for classes",
+     "Freeze and refund terms",
+     "No-show rule",
+     "Minimum age"
+    ],
+    "refs": "Third Space /booking-rules/, Body Factory /gym-memberships FAQ"
+   },
+   {
+    "tier": 2,
+    "name": "Coaches",
+    "path": "/about/coaches",
+    "why": "Named coaches are the strongest proof a training venue has. It waits on the owner's line-up.",
+    "has": [
+     "Photo, name, credentials",
+     "What each coach leads",
+     "Private session rate"
+    ],
+    "refs": "Unit 27 #coaches, Third Space club pages"
+   },
+   {
+    "tier": 2,
+    "name": "Groups and teams",
+    "path": "/visit/groups",
+    "why": "Corporate and team bookings are priced \"on request\" and their button goes to a page with no form.",
+    "has": [
+     "Group types: school team, affiliate gym, company, LGU",
+     "Group size and dates (yes, tentative, not decided)",
+     "Meals, rooms, transfers needed",
+     "\"This form does not confirm a reservation\""
+    ],
+    "refs": "Thanyapura /sports-camps/, Wanderlust /bring-your-retreat"
+   },
+   {
+    "tier": 2,
+    "name": "Getting here and trip cost",
+    "path": "/visit/getting-here",
+    "why": "The transport options are already written but not shown, and visitors need a cost estimate.",
+    "has": [
+     "Naga and Legazpi airports, drive times",
+     "Transfer options and prices",
+     "A week's budget"
+    ],
+    "refs": "Tiger /about/training-camp-expected-expenses-budget, Playitas FAQ"
+   },
+   {
+    "tier": 3,
+    "name": "Guides",
+    "path": "/guides",
+    "why": "Race guides bring travelling athletes in from search.",
+    "has": [
+     "HYROX Manila, Singapore and Jakarta guides",
+     "Training plans",
+     "Recovery how-tos"
+    ],
+    "refs": "Body Factory blog (about 25 HYROX posts)"
+   }
+  ]
+ },
+ "info": {
+  "columns": [
+   "BaseCamp",
+   "Thanyapura",
+   "Tiger",
+   "Unit 27",
+   "Body Factory",
+   "Wanderlust",
+   "La Santa",
+   "Playitas",
+   "Othership",
+   "Third Space",
+   "OMMO",
+   "Fitness First",
+   "CWC"
+  ],
+  "rows": [
+   [
+    "Day pass or drop-in price",
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0,
+     1,
+     1,
+     0,
+     2,
+     1,
+     1
+    ]
+   ],
+   [
+    "Monthly membership price",
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0,
+     1,
+     2,
+     1,
+     2,
+     0
+    ]
+   ],
+   [
+    "What each price includes",
+    [
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   [
+    "Multi-day camp or package price",
+    [
+     1,
+     2,
+     2,
+     1,
+     1,
+     2,
+     2,
+     0,
+     2,
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   [
+    "Accommodation offered or partnered",
+    [
+     1,
+     2,
+     2,
+     0,
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   [
+    "Book a class online",
+    [
+     1,
+     1,
+     1,
+     1,
+     2,
+     0,
+     1,
+     1,
+     2,
+     1,
+     2,
+     1,
+     1
+    ]
+   ],
+   [
+    "Pay online",
+    [
+     1,
+     0,
+     2,
+     1,
+     2,
+     2,
+     1,
+     1,
+     2,
+     1,
+     2,
+     2,
+     1
+    ]
+   ],
+   [
+    "Timetable with real times",
+    [
+     0,
+     2,
+     2,
+     2,
+     1,
+     2,
+     2,
+     2,
+     1,
+     2,
+     2,
+     0,
+     1
+    ]
+   ],
+   [
+    "Spots left or capacity shown",
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     2,
+     null,
+     0,
+     1,
+     0,
+     null
+    ]
+   ],
+   [
+    "Cancellation policy",
+    [
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     null
+    ]
+   ],
+   [
+    "Opening hours",
+    [
+     0,
+     2,
+     2,
+     2,
+     2,
+     0,
+     1,
+     2,
+     0,
+     2,
+     0,
+     2,
+     1
+    ]
+   ],
+   [
+    "Address and map or directions",
+    [
+     2,
+     1,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     null
+    ]
+   ],
+   [
+    "How to get there (airport, transport)",
+    [
+     1,
+     1,
+     2,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     2
+    ]
+   ],
+   [
+    "Real facility photos",
+    [
+     0,
+     2,
+     2,
+     1,
+     2,
+     2,
+     null,
+     null,
+     2,
+     2,
+     1,
+     1,
+     2
+    ]
+   ],
+   [
+    "Video or virtual tour",
+    [
+     1,
+     1,
+     2,
+     2,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    "Coach profiles with credentials",
+    [
+     0,
+     1,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     0,
+     2,
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    "Member reviews or testimonials",
+    [
+     0,
+     1,
+     1,
+     2,
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     2,
+     null,
+     0
+    ]
+   ],
+   [
+    "Recovery menu with prices",
+    [
+     2,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    "Beginner path or first-visit guide",
+    [
+     0,
+     1,
+     1,
+     2,
+     1,
+     0,
+     2,
+     1,
+     2,
+     0,
+     2,
+     1,
+     1
+    ]
+   ],
+   [
+    "FAQ",
+    [
+     2,
+     1,
+     2,
+     1,
+     2,
+     0,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   [
+    "Events calendar with dates",
+    [
+     0,
+     1,
+     1,
+     1,
+     2,
+     1,
+     2,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    "Chat, WhatsApp or Messenger",
+    [
+     2,
+     2,
+     0,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     null
+    ]
+   ],
+   [
+    "Second language",
+    [
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   [
+    "Safety, medical or waiver info",
+    [
+     1,
+     1,
+     1,
+     1,
+     2,
+     0,
+     1,
+     1,
+     2,
+     1,
+     0,
+     1,
+     1
+    ]
+   ],
+   [
+    "Kids, family or teens policy",
+    [
+     1,
+     2,
+     2,
+     1,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     1,
+     2,
+     1
+    ]
+   ],
+   [
+    "Groups, teams or corporate offer",
+    [
+     1,
+     2,
+     1,
+     0,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     1,
+     1,
+     1
+    ]
+   ]
+  ]
+ },
+ "reference": {
+  "k": "thanyapura",
+  "intro": "Thanyapura is the closest match to BaseCamp: a training venue with recovery, camps and rooms in Southeast Asia. It is the reference for how to package a training trip, but not the strongest site overall. At 94 it scores below Tiger Muay Thai, Othership, Body Factory, Third Space and Unit 27, which are the ones to copy on pricing and booking. thanyapura.com is now only a holding page; the resort site is thanyapura-phuket.com.",
+  "strengths": [
+   "Package pages with three priced tiers (Fitness: 3 days ฿9,200, 7 days ฿18,200, 14 days ฿34,300), a comparison table and one shared \"included in every package\" list (/package/fitness-package/).",
+   "A short-stay ladder on one page: day ฿900, week ฿2,500, month ฿4,500, with \"no joining fees\" and a one-day free trial (/short-term-membership/, /gym-membership/).",
+   "A group and camp enquiry that collects headcount, rooms, meals, transfers and budget in one go (/sports-camps/).",
+   "Hard specs athletes plan around: 50 m pool, 25-28°C water, 500 m track, 900 sq m gym (/journey/athletes/).",
+   "A facility hours table with planned closures (/facilities-availability/)."
+  ],
+  "weaknesses": [
+   "No online booking or payment for training: every \"Book Now\" opens an enquiry form with a 24-hour reply promise.",
+   "No cancellation policy, and package prices never say per person or whether a room is included.",
+   "Numbers contradict each other: 70+ weekly classes, 80+ weekly and 70 a month; airport 15 and 25 minutes.",
+   "Key information sits in PDFs (spa prices, class fees, timetables), and the events listing still shows only 2024."
+  ],
+  "copy": [
+   "Package page order: who it is for, 3 priced tier cards, comparison table, \"included in every package\", \"perfect for you if\", photos, short form. Source /package/triathlon-package/. For BaseCamp /visit/camps.",
+   "One shared \"included in every package\" block so tier cards show only what changes. Source /package/fitness-package/. For /visit/camps and the price guide.",
+   "Day, week and month cards in one row, one marked popular, with \"short passes count toward a membership\". Source /short-term-membership/. For /membership/price-guide.",
+   "A 4-field free-trial form with terms \"first-time guests only, one per person\". Source /gym-membership/. For /membership or a founding \"first class free\".",
+   "Member versus non-member price per session (for example ฿400 vs ฿1,300), as a web table, not a PDF. For the price guide and /classes.",
+   "A level label on every timetable slot. Source December class PDF. For /schedule/timetable.",
+   "Each timetable cell names the exact zone. For /schedule/timetable (running loop, HYROX zone, recovery).",
+   "A facility hours table with a planned-closures column. Source /facilities-availability/. For /visit.",
+   "A named-zone facilities map with a card per zone. Source /facilities-map/. For /facilities, labelled as concept until built.",
+   "A spec sheet with lengths, surfaces, temperatures and brands. Source /journey/athletes/. For /facilities/training and /facilities/recovery.",
+   "A group enquiry that asks dates as yes / tentative / not decided and ends with \"Submitting this form does not confirm a reservation\". Source /sports-camps/. For a new /visit/groups.",
+   "A day-by-day itinerary for a fixed-date camp plus the next 4 dates. Source /promotion/5days-4nights-tennis-holiday/. For /visit/camps and /schedule/events.",
+   "A reply promise after every form. Source /train-with-us/. For /contact and /schedule/book, with Messenger and Viber for Filipino buyers.",
+   "A \"who are you?\" menu by traveller type (first time, athletes, groups, families). Source home menu. For the BaseCamp home page."
+  ]
+ },
+ "competitors": [
+  {
+   "k": "tiger",
+   "what": "The original destination gym in Phuket: Muay Thai, MMA and fitness, including HYROX365, sold to travellers with rooms, meals and airport pickup. Read live as raw HTML; the site blocks automated browsers.",
+   "best": [
+    "Every training type priced for 1 week, 1 month and 3 months, plus 5 room tiers, on one page (/prices). Day pass 1,000 THB; a week of all-inclusive training 5,500 THB.",
+    "One prepaid cart for training, room, meal card, massage and airport pickup (/booking).",
+    "A real-time timetable, embedded per class (/training/hyrox).",
+    "A monthly budget and visa guide (/about/training-camp-expected-expenses-budget)."
+   ],
+   "copy": [
+    "A duration by tier price grid on /visit/camps.",
+    "A \"what a week in Pili costs\" block on /visit.",
+    "Event posts with date, time, inclusions and ticket price on /schedule/events."
+   ]
+  },
+  {
+   "k": "unit27",
+   "what": "A strength, CrossFit and HYROX gym on Soi Ta-iad, Phuket, open since 2013, selling class credits and 1-week to monthly passes to travellers. A one-page site.",
+   "best": [
+    "The strongest first screen: what, where, rating, \"since 2013\", then Book or See prices.",
+    "\"How long are you training with us?\" price tabs with a per-day cost: drop-in ฿450, 7 days unlimited ฿3,500, a month ฿10,000.",
+    "A dated timetable with an \"on now / next up\" countdown.",
+    "Ice bath and sauna ฿250, free on training days with 6+ credits; classes ranked on an intensity scale; English and Thai."
+   ],
+   "copy": [
+    "The duration picker with per-day maths on the price guide.",
+    "An intensity scale and a \"Start here\" class on /classes.",
+    "Recovery free on training days on /facilities/recovery."
+   ]
+  },
+  {
+   "k": "bodyfactory",
+   "what": "A gym, recovery and stays brand in Bali with self-serve online buying and class booking.",
+   "best": [
+    "3 tiers across 7 lengths, from IDR 350,000++ for a day to IDR 28,160,000++ for a year (/gym-memberships).",
+    "A recovery-only Bronze pass that makes recovery a product (/gym-day-pass).",
+    "Plain policy FAQs: freezes, a 3-hour class cancellation rule, lockers, dress code, under-18s.",
+    "About 25 HYROX blog posts targeting race-travel searches."
+   ],
+   "copy": [
+    "A recovery-only pass on the price guide.",
+    "Plain-language policy answers on a new /membership/policies.",
+    "HYROX race guides for Manila, Singapore and Jakarta."
+   ]
+  },
+  {
+   "k": "wanderlust",
+   "what": "The home of CrossFit Wanderlust in Bali (crossfitwanderlust.com now redirects here): gym, on-site stays and dated retreats.",
+   "best": [
+    "A full travel ladder: day, 3-day, week and 2-week passes, a 7-day stay at IDR 11,754,857, and 8 dated 2027 retreats \"from $1999\" booked online (/membership, /retreats).",
+    "Line-by-line retreat inclusions: airport transfer, meals, coaching sessions counted.",
+    "A numbered zone spec sheet: 25+ racks, 25 m sled track, 3 Eleiko platforms (/gym)."
+   ],
+   "copy": [
+    "Dated camp departures with an inclusions list on /visit/camps.",
+    "A \"Bring your team\" enquiry with group type and size on /visit/groups.",
+    "Avoid its mistakes: it shows \"FOR DEMO PURPOSES ONLY\" checkout text, two addresses and three personal-training prices."
+   ]
+  },
+  {
+   "k": "lasanta",
+   "what": "An all-sport-inclusive resort on Lanzarote, open since 1983, with 80+ sports and its own races. Read through a text fetcher, so the visual scores are provisional.",
+   "best": [
+    "The best events page in the set: 29 dated camps and races to 2028, each with price (for example €280 for 1 week), inclusions, minimum level and a sold-out flag (/events).",
+    "Equipment counts on facility pages: \"6 SkiErgs and 6 RowErgs\" (/sports-facilities).",
+    "A dated renovation log of what is closed and when (/renovation)."
+   ],
+   "copy": [
+    "A dated \"what is open and what is not yet\" log on /about/the-build.",
+    "Per-camp minimum level and sold-out flags on /visit/camps.",
+    "An audience menu (locals, travellers, groups)."
+   ]
+  },
+  {
+   "k": "playitas",
+   "what": "A sports resort on Fuerteventura and an official HYROX training club. Several pages returned errors on the day; they were read from the site's own content server.",
+   "best": [
+    "A live class shop showing trainer, place, price and spots left (\"39 Available\", \"fully booked\").",
+    "A 37-question FAQ built on numbers (/en/faq-0).",
+    "A HYROX court page with counts: \"4 wallball stations\", \"2 sleds with ropes\" (/en/facility/hybrid-court)."
+   ],
+   "copy": [
+    "Coach, zone, price and spots left on every timetable card.",
+    "A grouped FAQ that answers in numbers.",
+    "Camps tied to a real race date (for example HYROX Manila)."
+   ]
+  },
+  {
+   "k": "othership",
+   "what": "A social sauna and cold-plunge bathhouse in Toronto and New York. No gym or training; the benchmark for recovery and first visits.",
+   "best": [
+    "Recovery set out as a protocol with numbers: sauna 15-20 min, plunge 1-3 min, rest 10 min, sauna 60-100°C, plunge 0-4°C (/experience).",
+    "A 5-step first-visit guide with an orientation video (/first-timers).",
+    "A short-stay intro offer: 14 sessions in 2 weeks, not auto-renewed."
+   ],
+   "copy": [
+    "A starter contrast circuit with numbers on /facilities/recovery.",
+    "A first-visit page.",
+    "A 7- or 14-day visitor pass, one session a day."
+   ]
+  },
+  {
+   "k": "thirdspace",
+   "what": "A group of luxury London health clubs, members only. The benchmark for facility specs, membership terms and timetables.",
+   "best": [
+    "Measured facility specs: 13 m climbing wall, 85 bikes, 6-lane sled track (/clubs/canary-wharf/).",
+    "Prices per club with joining fee, freeze and cancel terms in numbers (£257-£345 a month).",
+    "A public timetable with real times and instructors, plus written booking rules (/booking-rules/).",
+    "A Recovery Membership at £165 a month with a suggested weekly dose."
+   ],
+   "copy": [
+    "A spec line per zone on /facilities/training.",
+    "Written freeze, cancel and joining-fee terms on /membership.",
+    "Do not claim official HYROX partner status unless it exists."
+   ]
+  },
+  {
+   "k": "ommo",
+   "what": "A coached hybrid and HYROX-style studio in Greenhills, San Juan, with open gym for race simulations. Prices and booking run on a Rezerv portal. It does not claim official HYROX status.",
+   "best": [
+    "A live timetable with coach, duration and \"Fully Booked\" state (ommoathletica.rezerv.co/timetable).",
+    "Every plan shows its commitment and billing: unlimited classes ₱1,747 a week on a 4-month commitment; ₱30,300 for 4+1 months paid in full; drop-in ₱1,200; open gym ₱750.",
+    "A free first class (₱0) and \"You + 1\" / \"You + 2\" bring-a-friend packs.",
+    "A 4-step first-visit guide on the home page."
+   ],
+   "copy": [
+    "Commitment length and billing next to every BaseCamp price.",
+    "A free first class at launch.",
+    "Bring-a-friend packs for travelling pairs."
+   ]
+  },
+  {
+   "k": "fitnessfirst",
+   "what": "A national premium chain with 9 Metro Manila clubs. It says it is an official HYROX training club.",
+   "best": [
+    "Joining fee (zero), payment modes, commitment and cancellation notice answered in one FAQ (/Membership).",
+    "A plan comparison table: Single, Multi and pay-per-visit FitPass.",
+    "A 1-day free trial and an age policy in numbers (14+, kids 8 to 15)."
+   ],
+   "copy": [
+    "A 3-column comparison (day pass, founding, standard) with included and not included rows.",
+    "Joining fee, lock-in and cancellation notice in numbers.",
+    "Avoid its mistake: Single Club shows \"From PHP 3,100\" and \"From PHP 2,650\" on the same page."
+   ]
+  },
+  {
+   "k": "cwc",
+   "what": "The CamSur Watersports Complex, BaseCamp's neighbour in the Capitol Complex, sold through the province's VisitCamSur booking portal. Its old domain cwcwake.com has been parked since March 2024.",
+   "best": [
+    "Stay and activity bundles with inclusions and airport pickup: Splash &amp; Swing 3 days 2 nights from ₱1,999; Ultimate Three-Day Escape from ₱6,500.",
+    "One portal sells every Capitol Complex venue: CWC, golf, pickleball, hotel.",
+    "A seven-language switcher (no Filipino)."
+   ],
+   "copy": [
+    "A \"Train + Stay\" package card in the same shape on /visit/camps, listed on VisitCamSur.",
+    "Cross-links between BaseCamp and the other Capitol Complex venues.",
+    "A checked-in guest rate for Villa Del Rey guests, like the pickleball tourist pass."
+   ]
+  }
+ ],
+ "fixes_intro": "Bugs, wrong claims and leftovers in the current code. Each was checked in the file named. Three agent findings were corrected on checking: the two open-gym prices cover different hours, \"Join early access\" leading to the plans was a deliberate change, and the medical disclaimer does show, but only inside the booking form.",
+ "fixes": [
+  {
+   "priority": "High",
+   "problem": "/pay tells visitors \"Online payment isn't switched on yet. Add the PayMongo or PayPal keys to turn it on.\" Every Join and Purchase button ends here until the keys are added.",
+   "where": "src/app/pay/page.tsx:152",
+   "fix": "Show a visitor message (\"Online payment opens at launch\") with a link to the request form; keep the key hint for staff only."
+  },
+  {
+   "priority": "High",
+   "problem": "\"General inquiry\" on all 8 class pages and \"Inquire\" for corporate go to /contact, which has no form and ignores <code>?interest=</code>.",
+   "where": "src/app/classes/styles/[slug]/page.tsx:93; src/components/membership/FromPrices.tsx:74; src/app/contact/page.tsx:47",
+   "fix": "Add an enquiry form that reads <code>?interest=</code>, or relabel the buttons \"Email or WhatsApp us\"."
+  },
+  {
+   "priority": "High",
+   "problem": "\"Request this class\" drops the class: the booking form only knows the 5 old programmes, so a station slug such as sled-push is ignored.",
+   "where": "src/app/schedule/book/page.tsx:46; src/components/schedule/BookingRequestForm.tsx:72-77",
+   "fix": "Build the class list from the 8 station classes."
+  },
+  {
+   "priority": "High",
+   "problem": "Planned rooms are shown as built: the hyperbaric chamber and plunge pools on /facilities/recovery, the yoga studio as one of \"three rooms to train\", and the home lede promising cold plunge. The data marks them planned or phase 2.",
+   "where": "src/data/facilities.ts:276, :284; src/app/page.tsx:97; src/content/defaults.ts:473, :478",
+   "fix": "Add a \"Planned\" label per room and word the home lede to what opens on day one."
+  },
+  {
+   "priority": "High",
+   "problem": "Planned recovery items (hyperbaric ₱3,500, cryotherapy ₱1,500, NAD+ ₱2,800) show on the price guide with no badge, and the medical disclaimer is not passed to the price guide.",
+   "where": "src/components/membership/pricing.ts:135-137; src/app/membership/price-guide/page.tsx:35",
+   "fix": "Badge each planned item and pass <code>disclaimer</code>."
+  },
+  {
+   "priority": "High",
+   "problem": "Photos of a finished gym appear in the social gallery with no label, linked to Instagram. They are outside the folders the label rule checks, and BaseCamp is not built.",
+   "where": "src/content/defaults.ts:590-612; src/components/ui/ai-image.ts",
+   "fix": "Move them under a labelled folder or replace them with real construction photos."
+  },
+  {
+   "priority": "High",
+   "problem": "Every canonical, the sitemap, robots and structured data point to localhost because the site address is not set.",
+   "where": ".env (NEXT_PUBLIC_SITE_URL); src/data/brand.ts:22-25",
+   "fix": "Set the real domain in Vercel before launch."
+  },
+  {
+   "priority": "Medium",
+   "problem": "The founding offer differs: \"30% off for your first six months, or a lifetime alumni rate\" on the founding page and FAQ, only six months on launch promotions.",
+   "where": "src/content/defaults.ts:287; src/components/membership/LaunchPromos.tsx:58-61",
+   "fix": "Owner picks one wording; use it everywhere."
+  },
+  {
+   "priority": "Medium",
+   "problem": "Camps say \"Inquiry only\", but the checkout accepts phase-2 items, so camps can be paid as a deposit.",
+   "where": "src/content/defaults.ts:261; src/lib/payments/catalog.ts:34",
+   "fix": "Owner decides. Either remove camps from checkout or drop \"Inquiry only\"."
+  },
+  {
+   "priority": "Medium",
+   "problem": "The day-pass card shows Standard ₱650 and Weekend ₱800, but \"Purchase\" buys only the standard pass.",
+   "where": "src/components/membership/LaunchPromos.tsx:69",
+   "fix": "Give each price its own button."
+  },
+  {
+   "priority": "Medium",
+   "problem": "The ₱3,500 open-gym Monthly Pass (all hours) costs more than the ₱2,500 Local Basic membership (staffed hours). The difference is never explained, so it reads as paying more for less.",
+   "where": "src/content/defaults.ts:212, :228",
+   "fix": "Say \"staffed hours\" versus \"all hours\" on both cards, or align the prices."
+  },
+  {
+   "priority": "Medium",
+   "problem": "\"Become an early member\" on /about/design and /about/the-build goes to /contact.",
+   "where": "src/app/about/design/page.tsx:28; src/app/about/the-build/page.tsx:58",
+   "fix": "Point it to /membership/founding."
+  },
+  {
+   "priority": "Medium",
+   "problem": "The price guide's button reads \"Get a Book\", and \"Need help choosing? Talk to us\" goes to the plans, not to a person.",
+   "where": "src/components/membership/FromPrices.tsx:33-39; src/app/membership/price-guide/page.tsx:32",
+   "fix": "Rename to \"Choose\" or \"Book\"; point \"Talk to us\" to /contact."
+  },
+  {
+   "priority": "Medium",
+   "problem": "/schedule/events says \"Compete every week\" while all 8 formats are planned, and /classes says \"Every station has a weekly coached class\" while the timetable lists none.",
+   "where": "src/app/schedule/events/page.tsx:28; src/data/workout-types.ts:142",
+   "fix": "Word both as plans until they run."
+  },
+  {
+   "priority": "Medium",
+   "problem": "The /visit description promises car rental and van transfers, but those options are never shown.",
+   "where": "src/data/visit.ts:10, :30-35; src/app/visit/page.tsx:53",
+   "fix": "Render the options list."
+  },
+  {
+   "priority": "Medium",
+   "problem": "\"Dedicated outdoor training facility\" conflicts with \"All under one roof\".",
+   "where": "src/content/defaults.ts:330; src/app/facilities/training/page.tsx:36",
+   "fix": "Owner confirms which is true; fix the other."
+  },
+  {
+   "priority": "Low",
+   "problem": "The sitemap leaves out the 16 class pages (8 in English, 8 in Filipino).",
+   "where": "src/content/sitemap.ts:91; src/app/sitemap.ts",
+   "fix": "Add the station routes."
+  },
+  {
+   "priority": "Low",
+   "problem": "\"Core tier · Most popular\" on the Athlete tier before anyone has joined.",
+   "where": "src/content/defaults.ts:213",
+   "fix": "Use \"Recommended\" until there are members."
+  },
+  {
+   "priority": "Low",
+   "problem": "No llms.txt; the structured data has no coordinates or opening hours (the coordinates exist in settings), and no breadcrumbs.",
+   "where": "public/; src/components/seo/JsonLd.tsx",
+   "fix": "Add llms.txt, <code>geo</code> and, once set, opening hours."
+  }
+ ],
+ "seo": {
+  "intro": "Read from each homepage as the server sends it, with the plugin's search check. BaseCamp was read from a local production build.",
+  "note": "Speed was not measured. Anytime Fitness Philippines blocked the check with a bot challenge. Third Space styles its headline as a heading but does not mark it as one; the CamSur Watersports booking site draws its headings in the browser.",
+  "rows": [
+   {
+    "site": "BaseCamp (local build)",
+    "status": "200",
+    "description": "yes",
+    "canonical": "yes (localhost)",
+    "share_image": "yes",
+    "h1": "1",
+    "structured_data": "3 types: SportsActivityLocation, HealthClub, PostalAddress",
+    "sitemap": "46"
+   },
+   {
+    "site": "Thanyapura Phuket",
+    "status": "200",
+    "description": "yes",
+    "canonical": "yes",
+    "share_image": "yes",
+    "h1": "1",
+    "structured_data": "10 types incl. BreadcrumbList",
+    "sitemap": "486"
+   },
+   {
+    "site": "Tiger Muay Thai",
+    "status": "301 then 200",
+    "description": "yes",
+    "canonical": "yes",
+    "share_image": "yes",
+    "h1": "1",
+    "structured_data": "5 types: WebSite, WebPage, ImageObject",
+    "sitemap": "10,299"
+   },
+   {
+    "site": "Unit 27",
+    "status": "200",
+    "description": "yes",
+    "canonical": "missing",
+    "share_image": "yes",
+    "h1": "1",
+    "structured_data": "none",
+    "sitemap": "none (404)"
+   },
+   {
+    "site": "Body Factory Bali",
+    "status": "308 then 200",
+    "description": "yes",
+    "canonical": "yes",
+    "share_image": "yes",
+    "h1": "1",
+    "structured_data": "5 types incl. HealthClub, GeoCoordinates, OpeningHours",
+    "sitemap": "150"
+   },
+   {
+    "site": "Wanderlust",
+    "status": "301 then 200",
+    "description": "yes",
+    "canonical": "yes",
+    "share_image": "yes",
+    "h1": "1",
+    "structured_data": "5 types incl. HealthClub",
+    "sitemap": "12"
+   },
+   {
+    "site": "Club La Santa",
+    "status": "200 (on retry)",
+    "description": "yes",
+    "canonical": "yes",
+    "share_image": "yes",
+    "h1": "1",
+    "structured_data": "8 types incl. Organization, ContactPoint",
+    "sitemap": "841"
+   },
+   {
+    "site": "Playitas",
+    "status": "301 then 200",
+    "description": "yes",
+    "canonical": "yes",
+    "share_image": "yes",
+    "h1": "1",
+    "structured_data": "none",
+    "sitemap": "error (500)"
+   },
+   {
+    "site": "Othership",
+    "status": "301 then 200",
+    "description": "yes",
+    "canonical": "missing",
+    "share_image": "yes",
+    "h1": "1",
+    "structured_data": "10 types incl. HealthClub, AggregateRating, OpeningHours",
+    "sitemap": "235"
+   },
+   {
+    "site": "Third Space",
+    "status": "301 then 200",
+    "description": "yes",
+    "canonical": "yes",
+    "share_image": "yes",
+    "h1": "0",
+    "structured_data": "11 types incl. BreadcrumbList",
+    "sitemap": "600"
+   },
+   {
+    "site": "Gold's Gym PH",
+    "status": "200",
+    "description": "yes",
+    "canonical": "missing",
+    "share_image": "missing",
+    "h1": "1",
+    "structured_data": "none",
+    "sitemap": "none (404)"
+   },
+   {
+    "site": "CamSur Watersports (booking site)",
+    "status": "301 then 200",
+    "description": "missing",
+    "canonical": "missing",
+    "share_image": "missing",
+    "h1": "0",
+    "structured_data": "2 types: Organization, PostalAddress",
+    "sitemap": "300"
+   }
+  ]
+ },
+ "decisions_intro": "Facts only the BaseCamp team can give. Each one blocks part of the score; the cards above mark the actions that wait on them.",
+ "decisions": [
+  {
+   "status": "Open",
+   "topic": "Opening date and hours",
+   "note": "Needed for the schedule, the visit page and the structured data. Everything shows \"to be announced\"."
+  },
+  {
+   "status": "Open",
+   "topic": "Class times, coaches and capacity",
+   "note": "Needed to replace the sample timetable and to show spots left."
+  },
+  {
+   "status": "Open",
+   "topic": "Coach line-up",
+   "note": "Names, credentials and photos for a coaches page. \"In preparation\" on the build page."
+  },
+  {
+   "status": "Open",
+   "topic": "Founding offer wording",
+   "note": "Six months at 30% off, or six months \"or a lifetime alumni rate\"? The pages disagree."
+  },
+  {
+   "status": "Open",
+   "topic": "Step 2 prices (₱800 weekend day pass, ₱3,150 founding, cap 100)",
+   "note": "Set up in the code and awaiting the Governor's approval per the 27 November briefing. The site still labels the rates \"Proposed\". Against the market: ₱3,150 is at chain level (Fitness First ₱2,650-3,100) and ₱4,500 is 26-41% below OMMO's unlimited plans."
+  },
+  {
+   "status": "Open",
+   "topic": "Open gym: Local Basic ₱2,500 vs Monthly Pass ₱3,500",
+   "note": "Is the ₱1,000 difference only staffed hours versus all hours? If so, say it on both cards."
+  },
+  {
+   "status": "Open",
+   "topic": "What recovery opens on day one",
+   "note": "The data says an ice bath and sauna at launch; plunge circuits, hyperbaric, cryotherapy and NAD+ are planned. Confirm before the pages say otherwise."
+  },
+  {
+   "status": "Open",
+   "topic": "Camps: enquiry only, or deposit online?",
+   "note": "The price guide says enquiry only, and the checkout accepts a deposit."
+  },
+  {
+   "status": "Open",
+   "topic": "Cancellation, freeze and refund terms",
+   "note": "\"To be confirmed\" in the terms. Needed for a policies page."
+  },
+  {
+   "status": "Open",
+   "topic": "Outdoor facility or under one roof?",
+   "note": "The home page and the training page say different things."
+  },
+  {
+   "status": "Open",
+   "topic": "Phone number and operator's legal name",
+   "note": "The phone equals the example in the admin help text; the legal name is \"to be confirmed\" on /privacy. The CamSur Pickleball Club in the same complex lists +63 918 905 2392, which differs from BaseCamp's 0918-905-1234 only in the last four digits."
+  },
+  {
+   "status": "Open",
+   "topic": "Partner stay and transfers",
+   "note": "Can the Villa Del Rey stay and shuttle be named publicly?"
+  },
+  {
+   "status": "Open",
+   "topic": "HYROX status",
+   "note": "Only claim \"official HYROX training club\" (as Playitas and Third Space do) if BaseCamp holds it."
+  },
+  {
+   "status": "Settled",
+   "topic": "\"Join early access\" goes to the membership plans",
+   "note": "A deliberate change listed in the 27 November progress report, so it is not reported as a broken link."
+  }
+ ],
+ "method": [
+  "Eight research agents ran in parallel on 1 December 2026: BaseCamp's code, Thanyapura in depth, then two sites each for Phuket, Bali, the European sports resorts and best-in-class recovery and gyms, plus the Philippine market (stopped once and resumed with 3 sites instead of 4) and a search check.",
+  "BaseCamp is not live. It was scored from the code in <code>basecamp/</code> (the 27 November build) and a local production build that passed. The older <code>new_basecamp/</code> folder was ignored.",
+  "Every negative claim about BaseCamp was re-checked in the file named before it went into this report. Three agent claims were corrected on checking; they are listed in the fixes intro.",
+  "Every competitor figure comes from the page named next to it. Where a site contradicted itself (Tiger on VAT and private-session price, Othership's three intro prices, Thanyapura's class counts), both versions are in the notes.",
+  "Tiger Muay Thai blocks automated browsers, so it was read as raw HTML. Club La Santa, Playitas, Othership and Third Space were read through a text fetcher that cannot see images, so their design and mobile scores are provisional. Archive copies could not be used.",
+  "Visual design and mobile for BaseCamp were judged from the code, not from phone screenshots.",
+  "Scores use the same 1-10 anchors for every site. One point between two sites is noise; three points is a real difference. BaseCamp was scored last, against the competitor evidence.",
+  "Philippine prices come from each site's own pages, except Anytime Fitness, whose site blocks automated visits; its ₱2,500 average is from a search result and is marked as such. Facebook pages of Bicol gyms were not opened, so no Facebook-only prices are recorded."
+ ],
+ "market": {
+  "title": "Philippine market",
+  "intro": "Three Philippine sites were scored: a Manila HYROX-style studio, a national chain and BaseCamp's neighbour CWC. A Manila recovery studio and the Bicol gyms were recorded without a score. BaseCamp's ₱3,150 founding rate sits at chain level while promising coached classes and recovery, which Manila boutiques charge ₱6,000-7,600 a month for. The ₱800 day pass is cheap against Manila but five times the ₱150 CWC pool day next door.",
+  "table": {
+   "head": [
+    "Site",
+    "Item",
+    "Price",
+    "Against BaseCamp",
+    "Score"
+   ],
+   "rows": [
+    [
+     "OMMO Athletica, Greenhills",
+     "Coached class drop-in",
+     "₱1,200",
+     "₱800 day pass is ₱400 lower",
+     "90"
+    ],
+    [
+     "OMMO Athletica",
+     "Unlimited classes, 4-month commitment",
+     "₱1,747 a week (about ₱7,570 a month)",
+     "₱4,500 is about 41% lower",
+     "90"
+    ],
+    [
+     "OMMO Athletica",
+     "Open gym membership, 3 months",
+     "₱750 a week (about ₱3,250 a month)",
+     "About the same as ₱3,150 founding",
+     "90"
+    ],
+    [
+     "Fitness First PH",
+     "Single Club monthly, no joining fee",
+     "\"From ₱3,100\" and \"from ₱2,650\" on the same page",
+     "₱3,150 founding is at chain level",
+     "81"
+    ],
+    [
+     "Fitness First PH",
+     "FitPass per visit",
+     "From ₱483-646",
+     "₱800 is ₱154-317 higher",
+     "81"
+    ],
+    [
+     "Anytime Fitness PH",
+     "Average monthly (search result; site blocks bots)",
+     "₱2,500, joining fee ₱1,000",
+     "₱3,150 is ₱650 higher",
+     "not scored"
+    ],
+    [
+     "Cedo Wellness, Makati",
+     "Contrast therapy (sauna and cold plunge), 45 min",
+     "₱1,300",
+     "One session costs more than BaseCamp's day pass",
+     "not scored"
+    ],
+    [
+     "CWC / VisitCamSur, Pili",
+     "Pool day / 3-day 2-night stay package",
+     "₱150 / from ₱1,999",
+     "A BaseCamp weekend (₱1,600) costs about the same as the whole stay package",
+     "79"
+    ],
+    [
+     "BaseCamp CamSur",
+     "Weekend day pass / founding / standard monthly",
+     "₱800 / ₱3,150 / ₱4,500",
+     "",
+     "73"
+    ]
+   ],
+   "own_row": 8
+  },
+  "lists": [
+   {
+    "title": "What local buyers expect to see",
+    "intro": "",
+    "items": [
+     "Commitment length and billing next to every price (OMMO \"4-month commitment, billed weekly\"; Fitness First \"5, 6 or 12 months\").",
+     "The joining fee, or \"no joining fee\" (Fitness First \"ZERO\"; Anytime ₱1,000).",
+     "A free or cheap first try (OMMO free class; Fitness First 1-day trial; Cedo 3 sessions ₱3,000).",
+     "Pay per visit alongside memberships (Fitness First FitPass; OMMO class packs).",
+     "A live timetable they can book, with coach and \"full\" (OMMO).",
+     "Cancellation and freeze rules in numbers (OMMO 12 hours; Cedo 24 hours; Fitness First one month's notice).",
+     "Recovery explained with duration and safety screening (Cedo).",
+     "For visitors to Pili: stay and activity bundles with airport pickup (VisitCamSur)."
+    ]
+   },
+   {
+    "title": "Gaps no local competitor fills",
+    "intro": "These are BaseCamp's opening.",
+    "items": [
+     "No Philippine site combines coached HYROX-style training, sauna and cold plunge, and a stay package.",
+     "No site prices a multi-day training camp.",
+     "No Bicol gym publishes prices, a timetable or booking on its own website.",
+     "No local site has a Filipino version; BaseCamp's /fil is unique.",
+     "No site shows spots left; OMMO shows only \"Fully Booked\".",
+     "No HYROX simulation venue outside Metro Manila was found on the web."
+    ]
+   }
+  ]
+ }
+}
