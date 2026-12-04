@@ -104,6 +104,11 @@ Wording rule: never say BaseCamp is "fully compliant", "registered with the NPC"
 | Medical disclaimer (both languages) | Same legal review as the English | Pending | `basecamp_FE/src/i18n/fil/GLOSSARY.md` item 10 |
 | Any new health, trademark or partner claim | Owner, then legal | **PROPOSED** process | This file |
 
+## 6.1 Accessibility and estimates (4 Dec 2026)
+
+- **Accessibility:** internally it is accurate to say "every page passes an automated WCAG 2.1 AA scan" (`basecamp_FE/scripts/check-a11y.mjs`). In public copy do not say "fully accessible", "WCAG certified" or "WCAG compliant": there has been no manual audit and no test with screen-reader users. Status: **owner call** if a public accessibility statement is wanted.
+- **Trip costs and drive times** on /visit/getting-here are **Estimates** from the public sources listed on the page (dated 4 Dec 2026); repeat them with "about" and the source, never as a BaseCamp price.
+
 ## 7. Checklist before anything goes public
 
 1. Does it name HYROX or CrossFit? Then it says "-style" and claims no status.
@@ -116,6 +121,8 @@ Wording rule: never say BaseCamp is "fully compliant", "registered with the NPC"
 8. Does it name a never-print brand (list in `00-README.md`)? Then remove it.
 
 ## Change log
+
+- **2026-12-04:** Added accessibility wording (automated scan only; the public phrases to avoid are in section 6.1) and the rule that trip costs and drive times are sourced Estimates.
 
 - **2026-12-02:** Recorded owner approval of the exact existing price list and six-paid-month founding offer; separated that commercial approval from website/legal/Filipino sign-off.
 - **2026-12-02:** Reconciled the current working tree: medical outcome wording removed; planned recovery and price disclaimers implemented; media labels cover gallery, stations/steps, classes hero, facility video and unverified home footage; core booking/cancellation numbers published while remaining operating and legal facts stay TBC.

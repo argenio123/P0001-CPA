@@ -1,6 +1,6 @@
 # BaseCamp CamSur Brand Brain: setup guide
 
-Lives in `soldoc/brand/brand-brain/` (under `C:/code/project_september_2026_to_present/basecamp_code`). These are the knowledge files for a Claude Project, so every chat started there already knows what BaseCamp CamSur is, how it looks and sounds, who it is for and what it may and may not claim. Built 2026-12-02 from the Governor briefings (26 and 27 Nov 2026), the 27 Nov progress report, the 26 Nov combined website reports, the frozen 1 Dec site benchmark and the current `basecamp_FE` working tree. BaseCamp is **pre-launch**: no opening date, coaches, members, reviews or real facility photos exist. The owner approved the exact existing price list on 2026-12-02; those figures are **Published rates**, not Proposed. Unclear facts still carry `[TO CONFIRM]` and are listed under Open items.
+Lives in `soldoc/brand/brand-brain/` (under `C:/code/project_september_2026_to_present/P0001-CPA`). These are the knowledge files for a Claude Project, so every chat started there already knows what BaseCamp CamSur is, how it looks and sounds, who it is for and what it may and may not claim. Built 2026-12-02 from the Governor briefings (26 and 27 Nov 2026), the 27 Nov progress report, the 26 Nov combined website reports, the frozen 1 Dec site benchmark and the current `basecamp_FE` working tree. BaseCamp is **pre-launch**: no opening date, coaches, members, reviews or real facility photos exist. The owner approved the exact existing price list on 2026-12-02; those figures are **Published rates**, not Proposed. Unclear facts still carry `[TO CONFIRM]` and are listed under Open items.
 
 ## The 7 knowledge files
 
@@ -38,19 +38,19 @@ Every AI image is labelled "AI-generated image" and every render "Concept render
 If a fact is not in the files, ask me instead of guessing.
 ```
 
-## Current source documents (2026-12-02)
+## Current source documents (2026-12-04)
 
 | Document | Path | Status |
 |---|---|---|
 | Owner commercial-term corrections, 2 Dec 2026 | `soldoc/brand/brand-brain/brain.json` → `corrections` R1–R2 | **Current commercial authority:** exact existing prices approved/published; founding Php 3,150 for the first six paid months, cap 100; no lifetime rate |
 | Governor briefing, 27 Nov 2026 (updated) | `soldoc/BaseCamp-Governor-Briefing-27Nov-updated.pdf` | **Current plan and calendar authority.** Its request to approve prices is historical and superseded by R1–R2; Step 1 → 2 → 3 remains current |
 | Progress report, 27 Nov 2026 | `soldoc/BaseCamp-Progress-Report.pdf` | Current: task status (49 of 61) and what waits on the owner |
-| Re-rate round 3, 2 Dec 2026 | `soldoc/benchmark/BaseCamp-Site-Benchmark-Rerated-2Dec-r3-data.json` (+ `.html`) | **Current benchmark authority:** 94/150, rank 8 of 13, 7 of 15 targets met; owner approvals and Proposed facts applied (commits a760250, 037d9ab) |
+| Re-rate round 4, 4 Dec 2026 | `soldoc/benchmark/BaseCamp-Site-Benchmark-Rerated-2Dec-r3-data.json` (+ `.html`, + `soldoc/benchmark/BaseCamp-Site-Benchmark-Rerated-4Dec-r4.pdf`) | **Current benchmark authority:** 98/150, rank 6 of 13 (level with Club La Santa), 9 of 15 targets met, code score at commit 51af08c. Its `before_after` block keeps round 3 (2 Dec: 94/150, rank 8, 7 targets) as the "before" column |
 | Remediation benchmark data, 2 Dec 2026 | `soldoc/benchmark/BaseCamp-Site-Benchmark-Remediation-2Dec-data.json` | Superseded for BaseCamp's scores by the round 3 re-rate (84/150 baseline) |
 | Site benchmark data, 1 Dec 2026 | `soldoc/brand/brand-brain/_sources/2026-12-01-site-benchmark-report.json` | **Frozen historical baseline and competitor evidence**; retained unchanged |
 | Combined website reports, 26 Nov 2026 | `soldoc/BaseCamp-Combined-Reports.pdf` | Current, only the benchmark method, the top-10 rationale and the navbar/homepage recommendations |
 | Governor briefing, 26 Nov 2026 | `soldoc/BaseCamp-Governor-Briefing.pdf` | Current, only the "Winning the market" before/at/after-opening sequence and the measures of success (page 3) |
-| Site content and data (working tree audited 2 Dec 2026) | `basecamp_FE/src/content/defaults.ts`, `basecamp_FE/src/data/`, `basecamp_FE/src/app/` | **Claims and implementation authority**, using each item's availability flag (at-launch / planned / phase-2) |
+| Site content and data (working tree audited 4 Dec 2026, `dev` at 51af08c) | `basecamp_FE/src/content/defaults.ts`, `basecamp_FE/src/data/`, `basecamp_FE/src/app/` | **Claims and implementation authority**, using each item's availability flag (at-launch / planned / phase-2) |
 | Identity tokens and logos (`dev` branch) | `basecamp_FE/src/app/globals.css`, `basecamp_FE/src/app/fonts.ts`, `basecamp_FE/public/images/brand/` | **Identity authority** (last resort: no brand book in the repo) |
 | Filipino glossary (`dev` branch) | `basecamp_FE/src/i18n/fil/GLOSSARY.md` | Current for Filipino terms; its item 1 price note is out of date |
 | Site brand constants | `basecamp_FE/src/data/brand.ts` | Current: tagline, positioning line, address |
@@ -61,7 +61,7 @@ Read the current `basecamp_FE` working tree for implementation status. Use `git 
 - `soldoc/BaseCamp-Governor-Briefing.pdf` (26 Nov): replaced by the 27 Nov updated briefing on prices (₱850, ₱3,200, "29%"), task counts and scores. Its market sequence still holds (see above).
 - `soldoc/BaseCamp-Combined-Reports.pdf` (26 Nov): replaced on scores and progress by `soldoc/BaseCamp-Progress-Report.pdf` (27 Nov), and on the competitor set and BaseCamp's current state by the 1 Dec benchmark. Its founding cap "50–150" is replaced by the approved cap of 100.
 - `soldoc/BaseCamp-Governor-Briefing-27Nov.pdf`: not a separate source; byte-identical to the 27 Nov updated file (same MD5). Cite the updated file.
-- `new_basecamp/` and `wt_backup/`: older copies of the site; not sources.
+- `new_basecamp/` and `wt_backup/` (not in the repo): older copies of the site; not sources.
 - The scratch extract folder and `report.json` in the session's temporary folder (outside the repo): working copies only; the kept copy is in `_sources/`.
 
 ## Step 5: start creating (starter prompts)
@@ -125,12 +125,16 @@ Numbered and dated. New items take the next number; resolved items are marked **
 29. **Neighbour venue (2026-12-02):** cross-linking with CWC / VisitCamSur or listing a "Train + Stay" package there is a PROPOSED idea. Files: 04, 05.
 30. **Benchmark names in code comments (2026-12-02):** two code comments in `basecamp_FE/src/components/SocialGallery.tsx` and `basecamp_FE/src/styles/home.css` name a benchmark brand. Not shown to visitors; remove when convenient. Files: 00.
 31. **Benchmark report inconsistencies (2026-12-02):** which sites hold official HYROX club status (decisions list vs competitor cards), how many sites rank above the reference, and the "26–41%" vs "about 41%" price gap. Internal only. Files: 05.
+32. **Eight new languages (2026-12-04):** Bikol, Cebuano, Korean, Japanese, Chinese, Russian, Portuguese and Spanish are machine-assisted drafts on every public page and the member pages; native-speaker review pending (Bikol and Cebuano first). Files: 02.
+33. **Phone evidence (2026-12-04):** the cause of the top bar missing from automated phone screenshots is fixed (commit 51af08c), but no clean phone capture or real-phone test exists yet; the benchmark keeps Mobile at 6 until one does. Files: 01.
 
 ## Mind map
 
 `BaseCamp-CamSur-Brand-Brain-mindmap.svg` (from `mindmap.json`). No Miro board was made.
 
 ## Changelog
+
+- 2026-12-04 Update (round 4): folded in the 3–4 Dec site work on the `dev` branch (commits 9bb5f27 to 51af08c): ten languages (drafts), timetable On now / Next up and 4-week view, a page and sign-up form per race, day-by-day camp plans, drive times and a sourced week-in-Pili Estimate, FAQ to 40 and guides to 20, password reset, automatic tests and an accessibility pass. Owner layout decisions recorded in 01 §4.1 (no Book/Prices in the header, founding count only in the founding section, no "Who are you?", no footer language or station lists, no FAQ numbers); accessibility rules in 01 §4.2; languages in 02 §5.1; may-say lines in 04 §6; accessibility and estimate wording in 06 §6.1. New benchmark authority: round 4 re-rate, 98/150, rank 6 of 13 (before: 94/150, rank 8). New open items 32 and 33. PDF and mind map rebuilt.
 
 - 2026-12-02 Update (round 3): owner approvals folded in as corrections R3 (draft missing operating facts as **Proposed**, labelled in the same line, kept out of JSON-LD) and R4 (Villa Del Rey may be named as partner stay and shuttle; station class length 45-60 min confirmed; camps enquiry only). Open items 8 resolved; 10, 11 and 13 now carry Proposed values awaiting sign-off. New current benchmark source: round 3 re-rate, 94/150, rank 8 of 13. Files 00, 02, 03, 04, 06 and brain.json edited. The PDF was not rebuilt in this update (no browser use, at the owner's request) and still reflects the 84/150 state.
 

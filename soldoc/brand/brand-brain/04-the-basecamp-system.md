@@ -90,7 +90,9 @@ The 1 Dec benchmark found that no Philippine site combines coached HYROX-style t
 - At launch: ice bath and sauna, mobility deck. Massage and physiotherapy are planned, subject to confirmed providers.
 - Planned items, **with the word "planned"** (or "phase 2", or "coming later") in the same sentence or on the same card.
 - Exact prices from the approved price list, described as **Published rates**, with the amount, currency, unit, inclusions and availability kept together; USD approximations use ₱58 = US$1.
-- Fly into Naga or Legazpi, then drive to Pili.
+- Fly into Naga or Legazpi, then drive to Pili. Drive times as the site gives them: Naga Airport (WNP), about 3 km, 10–15 minutes; Bicol International Airport (DRP), 70–77 km, 1.5–2 hours by car, 2–3 hours by van or bus (`basecamp_FE/src/data/visit.ts`).
+- The cost of a week in Pili (room, meals, fares, training) as an **Estimate** with its listed sources, never as a quote. Camp day-by-day plans, race dates, prices, places and formats as **Proposed** (`basecamp_FE/src/data/visit.ts` CAMP_PLANS, `basecamp_FE/src/data/proposed.ts` PROPOSED_RACES).
+- The site is in 10 languages; translations other than English are drafts (02 section 5.1).
 - Renders and AI images, **labelled** "Concept render" / "AI-generated image" (Filipino: "Render ng disenyo" / "AI-generated na larawan").
 
 ### Never say

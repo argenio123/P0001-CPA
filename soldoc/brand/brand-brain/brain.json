@@ -3,7 +3,7 @@
   "slug": "basecamp",
   "project_root": "../../..",
   "built": "2026-12-02",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "status": "pre-launch",
   "read_order": [
     "04-the-basecamp-system.md",
@@ -19,7 +19,7 @@
     "plan": "soldoc/BaseCamp-Governor-Briefing-27Nov-updated.pdf",
     "calendar": "soldoc/BaseCamp-Governor-Briefing-27Nov-updated.pdf",
     "commercial_terms": "soldoc/brand/brand-brain/brain.json",
-    "benchmark": "soldoc/benchmark/BaseCamp-Site-Benchmark-Remediation-2Dec-data.json"
+    "benchmark": "soldoc/benchmark/BaseCamp-Site-Benchmark-Rerated-2Dec-r3-data.json"
   },
   "authority_notes": {
     "identity": "Last resort: shipped tokens (globals.css, fonts.ts) and logos in basecamp_FE/public/images/brand/. No brand book in the repo.",
@@ -34,7 +34,7 @@
     "current": [
       {
         "path": "soldoc/benchmark/BaseCamp-Site-Benchmark-Rerated-2Dec-r3-data.json",
-        "what": "Round 3 re-rate 2 Dec 2026: 94/150, rank 8 of 13, 7 of 15 targets met, owner approvals and Proposed facts applied",
+        "what": "Round 4 re-rate 4 Dec 2026: 98/150, rank 6 of 13 (level with Club La Santa), 9 of 15 targets met; before_after block keeps round 3 (94/150, 2 Dec)",
         "status": "current",
         "authority": "benchmark",
         "internal": true
@@ -130,6 +130,13 @@
         "path": "basecamp_FE/src/i18n/fil/GLOSSARY.md",
         "what": "Filipino term choices",
         "status": "current, except item 1 price note"
+      },
+      {
+        "path": "soldoc/benchmark/BaseCamp-Site-Benchmark-Rerated-4Dec-r4.pdf",
+        "what": "Print of the round 4 benchmark report (before and after)",
+        "status": "current",
+        "authority": "benchmark",
+        "internal": true
       }
     ],
     "superseded": [
@@ -207,7 +214,10 @@
     "Philippines' first",
     "Southeast Asia's first",
     "Get a Book",
-    "Compete every week"
+    "Compete every week",
+    "fully accessible",
+    "WCAG certified",
+    "WCAG compliant"
   ],
   "locked_lines": [
     "Train. Transform. Thrive.",
@@ -274,6 +284,6 @@
       "role": "Sauna, cold exposure and planned advanced therapies: screening, safety and health-claim wording"
     }
   ],
-  "open_items": 24,
+  "open_items": 26,
   "resolved_items": 7
 }

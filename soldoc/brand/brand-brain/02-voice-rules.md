@@ -4,7 +4,7 @@ Knowledge file for the **BaseCamp CamSur Brand Brain**. Read `soldoc/brand/brand
 
 BaseCamp is **pre-launch**. Published prices exist, but nothing is open, staffed or scheduled yet; each offer still follows its at-launch, planned or phase-2 availability.
 
-Source keys (paths relative to `C:/code/project_september_2026_to_present/basecamp_code`; implementation status read from the current `basecamp_FE` working tree):
+Source keys (paths relative to `C:/code/project_september_2026_to_present/P0001-CPA`; implementation status read from the current `basecamp_FE` working tree):
 [CONTENT] `basecamp_FE/src/content/defaults.ts` · [BRAND] `basecamp_FE/src/data/brand.ts` · [HOME] `basecamp_FE/src/app/page.tsx` · [ABOUT] `basecamp_FE/src/data/about.ts` · [VISIT] `basecamp_FE/src/data/visit.ts` · [FAC] `basecamp_FE/src/data/facilities.ts` · [WT] `basecamp_FE/src/data/workout-types.ts` · [WD] `basecamp_FE/src/data/workout-details.ts` · [LP] `basecamp_FE/src/components/membership/LaunchPromos.tsx` · [UI] `basecamp_FE/src/i18n/ui.ts` · [GLOSS] `basecamp_FE/src/i18n/fil/GLOSSARY.md` · [FIL] `basecamp_FE/src/i18n/fil/phrases.ts`, `basecamp_FE/src/i18n/fil/content.ts`, `basecamp_FE/src/i18n/fil/data/brand.ts` · [GOV27] `soldoc/BaseCamp-Governor-Briefing-27Nov-updated.pdf` (plan authority) · [GOV26] `soldoc/BaseCamp-Governor-Briefing.pdf` · [PROG] `soldoc/BaseCamp-Progress-Report.pdf` · [COMB] `soldoc/BaseCamp-Combined-Reports.pdf` · [BENCH] `soldoc/brand/brand-brain/_sources/2026-12-01-site-benchmark-report.json`.
 
 Status words used in this file: **followed** (existing copy does it) · **followed (draft)** (Filipino copy does it; native-speaker review pending [GOV27]) · **wish** (stated, not followed) · **owner call** (undecided) · **PROPOSED** (drafted by Claude, owner to approve).
@@ -148,6 +148,13 @@ PROPOSED: one label per action, one action per label. "Join early access" = see 
 | Enquiry replies and form messages | Existing lines: "Email, call, or message us. We reply within one business day." (`basecamp_FE/src/app/contact/page.tsx`); "Expected response: within one business day." and "Thanks, your inquiry is in. We'll reply by email." [UI]. PROPOSED: reply in the language the person wrote in; quote only published prices and keep availability beside them; no opening date or class times; sign "The BaseCamp CamSur team" (sourced form: "The BaseCamp CamSur founding team" [CONTENT]). A reply promise after every form and a Messenger link are [BENCH] recommendations (PROPOSED); WhatsApp only after the phone is confirmed (C18). | partly followed; rest PROPOSED |
 | Governor / government briefings | Plain, numbers first, short tables, one page per topic. Head: "For the Governor's approval". Decisions as a numbered list. Scores and forecasts marked "* Estimate". Corrections stated openly. Prices in ₱. Internal vendor names are allowed here only. The briefings are the model for the plain style (gold lines 9–10). | followed [GOV26], [GOV27] |
 | Partners, corporate and camps | Site wording is "Inquiry" ("Inquiry is for corporate off-sites, camps, group bookings, partnerships, and media." [ABOUT]). No partner copy exists. Name a partner only after the owner confirms it may be named; Villa Del Rey is an **owner call**. | followed; owner call |
+
+### 5.1 Ten languages (3–4 Dec 2026)
+
+- The public site, the member log-in, sign-up and password-reset pages and the account area exist in **10 languages**: English (EN), Filipino (FIL), Bikol (BCL), Cebuano (CEB), Korean (KR), Japanese (JP), Simplified Chinese (CN), Russian (RU), Portuguese (PT) and Spanish (ES) (`basecamp_FE/src/i18n/config.ts`).
+- **English is the source.** Filipino has structured translations; the other eight are dictionary drafts (`basecamp_FE/src/i18n/locales/<language>/ui.json` and `site.json`). Every non-English language is a **draft pending native-speaker review** (open items 17 and 32). Do not describe any translation as reviewed or official.
+- Same in every language (do not translate): "Train. Transform. Thrive.", the pillar names TRAIN / TRANSFORM / THRIVE, BaseCamp CamSur, tier and product names, and place names (Pili, Naga, Legazpi, Camarines Sur).
+- Proposed facts keep their Proposed label in every language. New copy is written in English first, then added to every language's file; `basecamp_FE/scripts/check-locale-dicts.mjs` checks that none is missing.
 
 ## 6. Truth rules (non-negotiable)
 
