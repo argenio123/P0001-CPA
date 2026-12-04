@@ -2,7 +2,7 @@
  "meta": {
   "title": "BaseCamp Benchmark Re-rated (round 3)",
   "lede": "BaseCamp CamSur re-scored on 2 December 2026 after the owner approved the open decisions and asked for the missing operating facts to be drafted as Proposed. Code score 84 to 94/150, rank 8 of 13 (level with Thanyapura), 7 of 15 targets met. What is now fixed is listed first.",
-  "run_note": "Re-rated 2 December 2026 (round 3) from the dev branch, commits a760250 and 037d9ab, with the same anchors and the same frozen competitor evidence as the 1 December run. Checked with TypeScript, ESLint, the Filipino phrase check and a production build. No browser or phone capture was used in this round, at the owner's request. BaseCamp is still pre-launch and not deployed, so this is a code score; proposed values count for less than confirmed ones."
+  "run_note": "Re-rated 2 December 2026 (round 3) from the dev branch, commits a760250 and 037d9ab, with the same anchors and the same frozen competitor evidence as the 1 December run. Checked with TypeScript, ESLint, the Filipino phrase check and a production build. No browser or phone capture was used in this round, at the owner's request. BaseCamp is still pre-launch and not deployed, so this is a code score; proposed values count for less than confirmed ones. Updated 3 December 2026 with commit 97384e7 (FAQ, phone action bar, classes path); the score did not change."
  },
  "dimensions": [
   {
@@ -377,6 +377,8 @@
   "rerate": {
    "title": "What is now fixed: re-rated 2 December 2026 (round 3), 84 to 94/150 (code only)",
    "items": [
+    "<strong>3 December: the whole site now speaks 10 languages (no score change yet).</strong> The confusing 'EN' button is replaced by a globe menu that names the current language in its own script. Bikol and Cebuano join Filipino, and Korean, Japanese, Simplified Chinese, Spanish, Portuguese and Russian now cover every public page, the member log-in and sign-up pages and the member account area, so a button on a translated page stays in that language (only privacy and terms stay English and Filipino). System settings has a Language row, and Settings & privacy follows the chosen language. Type is fitted per language on desktop, tablet and phone, including fixes for Japanese menu labels breaking mid-word, overlapping Russian headlines and the log-in headline, which had one fixed size for every language. Translations are drafts for native-speaker review and nothing was checked in a browser, so Navigation and Mobile are not re-scored.",
+    "<strong>3 December: three code items toward 9 (score unchanged at 94).</strong> The FAQ grew from 12 to 29 answers with numbers in six groups; a phone action bar (Book, Prices, Message us) now sits on every public page; and /classes has a four-step path from Foundations to race prep. None of them alone reaches the next anchor: a 29-answer FAQ is what Playitas has at 7, the phone bar still needs a real-device check, and programme 8 needs named coaches and filmed demos. Commit 97384e7 on the dev branch.",
     "<strong>Schedule and availability, 2 to 5.</strong> The random sample week is gone. /schedule/timetable now shows a fixed proposed week of 23 sessions, each with a real time, zone, level, 45-60 minute length and a class size (12 for stations, 16 for group classes, 8 for Foundations, 20 for the simulation), all marked Proposed with coach TBA. /visit and /schedule show proposed hours for every zone (for example Mon-Fri 5:00 AM-10:00 PM, recovery Mon-Fri 7:00 AM-9:00 PM) and planned closures. 7 needs the owner to confirm the times and name coaches.",
     "<strong>Community and events, 2 to 5.</strong> /schedule/events lists six dated events from the proposed opening day, Saturday 6 March 2027: Founders Workout and open house, Community Dinner, Friday Night Lights every Friday from 12 March at 7:00 PM, the Opening Race on 27 March (HYROX-style simulation, heats of 20, members free, non-members P800), a monthly time trial and monthly Night Games, each with time, inclusions and price. 6 needs confirmed dates.",
     "<strong>Travel and stay, 5 to 6.</strong> Villa Del Rey is named as the partner stay and shuttle (owner-approved) on /visit/camps, /visit/getting-here and the camp packages. /visit/camps shows proposed first camps (weekend 15-16 May 2027, five-day immersive 7-11 June 2027) with 16 places each, enquiry only. 7 needs drive times, transfer prices and Pili lodging, fare and meal costs.",
@@ -1427,6 +1429,76 @@
    "where": "src/data/workout-types.ts; StationGuide.tsx",
    "fix": "45-60 minutes shown as confirmed.",
    "status": "Done 2 Dec"
+  },
+  {
+   "priority": "Medium",
+   "problem": "The FAQ had 12 answers, two of them out of date (freeze and under-18 rules).",
+   "where": "src/content/defaults.ts; src/app/about/faq/page.tsx",
+   "fix": "29 answers with numbers in six groups, English and Filipino.",
+   "status": "Done 3 Dec"
+  },
+  {
+   "priority": "Medium",
+   "problem": "On phones the main actions were only in the menu.",
+   "where": "src/components/layout/MobileActionBar.tsx",
+   "fix": "A sticky Book, Prices and Message us bar on phones.",
+   "status": "Done 3 Dec"
+  },
+  {
+   "priority": "Medium",
+   "problem": "/classes had no path from beginner to race.",
+   "where": "src/app/programs/page.tsx",
+   "fix": "A four-step path with proposed sizes and times.",
+   "status": "Done 3 Dec"
+  },
+  {
+   "priority": "High",
+   "problem": "The header language button showed only the other language's code (\"EN\" on Filipino pages), so visitors could not tell what it did.",
+   "where": "src/components/i18n/LanguageSwitcher.tsx",
+   "fix": "A globe menu naming the current language, every option in its own name, grouped Philippines / International.",
+   "status": "Done 3 Dec"
+  },
+  {
+   "priority": "Medium",
+   "problem": "Only English and Filipino; no Bikol for Camarines Sur, nothing for international visitors.",
+   "where": "src/i18n/config.ts; src/i18n/locales/*",
+   "fix": "Bikol, Cebuano, Korean, Japanese, Chinese, Spanish, Portuguese and Russian on the 9 key pages (drafts for native review).",
+   "status": "Done 3 Dec"
+  },
+  {
+   "priority": "Medium",
+   "problem": "Type sized for English: wide tracking and long display lines break in other scripts.",
+   "where": "scripts/gen-locale-type.mjs; src/styles/i18n-locales.css",
+   "fix": "Per-language tracking and display sizes at each breakpoint, CJK fonts and line breaking, hyphenation.",
+   "status": "Done 3 Dec"
+  },
+  {
+   "priority": "High",
+   "problem": "On a translated page, buttons and links led to English pages, so the language seemed to reset.",
+   "where": "src/i18n/paths.ts; scripts/gen-locale-routes.mjs",
+   "fix": "Every language covers every public page Filipino covers, plus log-in and sign-up; 159 of 189 links on the Japanese home page stay Japanese (the other 30 are the language menu's links to the other languages, privacy and terms).",
+   "status": "Done 3 Dec"
+  },
+  {
+   "priority": "High",
+   "problem": "Settings & privacy stayed English whatever language the member chose, and had no language option.",
+   "where": "src/i18n/ui-sections/account.ts; SystemSettingsForm.tsx",
+   "fix": "A Language row in System settings; the whole account area, messages included, follows the language.",
+   "status": "Done 3 Dec"
+  },
+  {
+   "priority": "High",
+   "problem": "Japanese menu labels broke mid-word and Russian hero lines overlapped in mixed fonts.",
+   "where": "src/styles/i18n-locales.css; src/app/fonts.ts",
+   "fix": "Labels never break inside a word; non-Latin headlines use one heavy face with real line spacing.",
+   "status": "Done 3 Dec"
+  },
+  {
+   "priority": "High",
+   "problem": "The member log-in and sign-up pages stayed English in every language, and the log-in button on a translated page led to the English page.",
+   "where": "src/i18n/ui-sections/auth.ts; src/components/members/Auth*.tsx; src/lib/members/types.ts",
+   "fix": "Log-in and sign-up pages in all 10 languages (headline, benefits, form, error messages, plans); every log-in link and redirect keeps the language, and the headline, tabs and labels are sized per language on desktop, tablet and phone.",
+   "status": "Done 3 Dec"
   }
  ],
  "seo": {
@@ -1783,8 +1855,12 @@
      "what": "Film each station movement (about 30 seconds each) with coaching cues and common faults."
     },
     {
+     "who": "Done 3 Dec",
+     "what": "A progression path on /classes#your-path: Foundations, group class, station classes, race prep, with proposed sizes and times."
+    },
+    {
      "who": "Code",
-     "what": "A progression map with entry rules: Foundations (4 sessions) → group class → race prep, with what you must be able to do at each step."
+     "what": "Entry rules for each step (what you must be able to do to move up), once the coaches set them."
     },
     {
      "who": "Code",
@@ -1966,8 +2042,12 @@
      "what": "Confirm the proposed terms so the policies page and FAQ answer as fact."
     },
     {
+     "who": "Done 3 Dec",
+     "what": "The FAQ grew from 12 to 29 answers with numbers, in six groups (/about/faq), in English and Filipino."
+    },
+    {
      "who": "Code",
-     "what": "Grow the FAQ to 30-40 answers and the guides to 20 or more articles: training plans, race guides, recovery how-tos, eating for training with Filipino food, all in English and Filipino."
+     "what": "Grow the FAQ to 40 answers and the guides from 3 to 20 or more articles: training plans, race guides, recovery how-tos, eating for training with Filipino food, all in English and Filipino."
     },
     {
      "who": "After opening",
@@ -1996,8 +2076,8 @@
    "ref": "Highest in the set is 8 (Unit 27, Third Space, Othership).",
    "needs": [
     {
-     "who": "Code",
-     "what": "A \"Who are you?\" menu on the home page: local, visitor, beginner, group, as Thanyapura does."
+     "who": "Done 3 Dec",
+     "what": "The \"Who are you?\" menu is already on the home page: first time, local member, traveling athlete, group or team."
     },
     {
      "who": "Code",
@@ -2019,8 +2099,12 @@
      "what": "Test every page and the booking and payment flow on a real iPhone and Android phone (the team, not an automated browser)."
     },
     {
-     "who": "Code",
-     "what": "A sticky bottom bar on phones (Book · WhatsApp · Prices), and the vertical home video."
+     "who": "Done 3 Dec",
+     "what": "A phone action bar on every public page: Book · Prices · Message us."
+    },
+    {
+     "who": "Budget",
+     "what": "The vertical home video for phones."
     },
     {
      "who": "After opening",
@@ -2046,6 +2130,220 @@
      "what": "A short founding-story film with real people and the real site."
     }
    ]
+  }
+ ],
+ "roadmap": [
+  {
+   "status": "Done 3 Dec",
+   "item": "FAQ to 29 answers with numbers",
+   "unlocks": "Content depth",
+   "where": "/about/faq · src/content/defaults.ts pricing.faq"
+  },
+  {
+   "status": "Done 3 Dec",
+   "item": "Phone action bar: Book, Prices, Message us",
+   "unlocks": "Mobile, Lead paths",
+   "where": "src/components/layout/MobileActionBar.tsx"
+  },
+  {
+   "status": "Done 3 Dec",
+   "item": "Classes progression path",
+   "unlocks": "Programmes",
+   "where": "/classes#your-path · src/app/programs/page.tsx"
+  },
+  {
+   "status": "Done 3 Dec",
+   "item": "Language menu redesign; 8 new languages on every public page, the log-in and sign-up pages and the account area (drafts); Language row in System settings",
+   "unlocks": "Navigation, Content depth, Mobile",
+   "where": "src/i18n · src/components/i18n/LanguageSwitcher.tsx"
+  },
+  {
+   "status": "Next (code)",
+   "item": "\"On now / next up\" line and a four-week view on the timetable",
+   "unlocks": "Schedule",
+   "where": "src/components/schedule/Timetable.tsx"
+  },
+  {
+   "status": "Next (code)",
+   "item": "An event page per race with date, time, price, inclusions, level, capacity and a register form",
+   "unlocks": "Events",
+   "where": "/schedule/events/[slug] (new)"
+  },
+  {
+   "status": "Next (code)",
+   "item": "Grow the FAQ to 40 and the guides from 3 to 20 or more, in English and Filipino",
+   "unlocks": "Content depth",
+   "where": "/about/faq · /visit/guides"
+  },
+  {
+   "status": "Next (code)",
+   "item": "Prices button in the header next to Join",
+   "unlocks": "Navigation",
+   "where": "src/components/layout/Header.tsx"
+  },
+  {
+   "status": "Next (code)",
+   "item": "Sourced \"week in Pili\" costs: lodging, tricycle and jeepney fares, meals, drive times (needs web research; say yes to allow it)",
+   "unlocks": "Travel",
+   "where": "src/data/visit.ts TRIP_COST"
+  },
+  {
+   "status": "Owner",
+   "item": "Sign off or change every Proposed fact: opening day, hours, the 23-session week and class sizes, events, camp dates, terms, ages, recovery settings",
+   "unlocks": "Schedule, Events, Travel, Recovery, Content",
+   "where": "one file: src/data/proposed.ts (+ timetable and events in src/content/defaults.ts)"
+  },
+  {
+   "status": "Owner",
+   "item": "Coach line-up: name, photo, credentials, what each leads, private-session rate",
+   "unlocks": "Trust, Programmes, Schedule",
+   "where": "src/content/defaults.ts people.coaches (admin: People)"
+  },
+  {
+   "status": "Owner",
+   "item": "Operator legal name, confirmed phone number, the province's public role",
+   "unlocks": "Trust, Brand story",
+   "where": "settings.contact · /privacy · /about"
+  },
+  {
+   "status": "Owner",
+   "item": "Pricing decisions: joining fee or none, 5 and 10 class packs, free first class, bring-a-friend, fixed camp prices, 2-week pass",
+   "unlocks": "Pricing, Travel",
+   "where": "src/content/defaults.ts pricing"
+  },
+  {
+   "status": "Owner",
+   "item": "Camps: take an online deposit or stay enquiry only; Villa Del Rey room rates; airport pickup prices",
+   "unlocks": "Travel, Lead paths",
+   "where": "src/lib/payments/catalog.ts · src/data/visit.ts"
+  },
+  {
+   "status": "Owner",
+   "item": "Installed equipment list with counts and brands; as-built track and loop lengths",
+   "unlocks": "Facilities",
+   "where": "src/data/facilities.ts"
+  },
+  {
+   "status": "Owner",
+   "item": "Native-speaker review of each new language (Bikol and Cebuano first), and approval to translate more pages",
+   "unlocks": "Content depth, Trust",
+   "where": "src/i18n/locales/<language>/ui.json and site.json"
+  },
+  {
+   "status": "Budget",
+   "item": "Photo and film shoot of the real space and members, vertical phone video, 3D or video tour",
+   "unlocks": "Facilities, Visual design, First screen, Trust, Brand story",
+   "where": "public/images · HomeHeroMedia.tsx"
+  },
+  {
+   "status": "After opening",
+   "item": "Switch on payments: domain, PayMongo or PayPal keys, production storage, one real paid booking",
+   "unlocks": "Lead paths, Schedule, Pricing",
+   "where": ".env on Vercel · src/lib/payments"
+  },
+  {
+   "status": "After opening",
+   "item": "Reviews (50+ on Google), member results, event results and galleries",
+   "unlocks": "Trust, Events, Content",
+   "where": "home, /about, /schedule/events"
+  },
+  {
+   "status": "After opening",
+   "item": "Real-phone test of every page and the booking flow (iPhone and Android)",
+   "unlocks": "Mobile",
+   "where": "the BaseCamp team"
+  }
+ ],
+ "languages": [
+  {
+   "code": "en",
+   "native": "English",
+   "english": "English",
+   "group": "International",
+   "coverage": "Whole site (source)",
+   "register": "Plain, direct",
+   "translated": "source"
+  },
+  {
+   "code": "fil",
+   "native": "Filipino",
+   "english": "Filipino",
+   "group": "Philippines",
+   "coverage": "Whole site + account",
+   "register": "Everyday Taglish",
+   "translated": "whole site"
+  },
+  {
+   "code": "bcl",
+   "native": "Bikol",
+   "english": "Central Bikol",
+   "group": "Philippines",
+   "coverage": "Whole site + account",
+   "register": "Naga / Camarines Sur Bikol",
+   "translated": "2407 of 2407"
+  },
+  {
+   "code": "ceb",
+   "native": "Cebuano",
+   "english": "Cebuano",
+   "group": "Philippines",
+   "coverage": "Whole site + account",
+   "register": "Standard Sinugboanon",
+   "translated": "2407 of 2407"
+  },
+  {
+   "code": "ko",
+   "native": "한국어",
+   "english": "Korean",
+   "group": "International",
+   "coverage": "Whole site + account",
+   "register": "Polite formal (합니다/하세요)",
+   "translated": "2407 of 2407"
+  },
+  {
+   "code": "ja",
+   "native": "日本語",
+   "english": "Japanese",
+   "group": "International",
+   "coverage": "Whole site + account",
+   "register": "です・ます",
+   "translated": "2407 of 2407"
+  },
+  {
+   "code": "zh",
+   "native": "简体中文",
+   "english": "Chinese (Simplified)",
+   "group": "International",
+   "coverage": "Whole site + account",
+   "register": "Mainland, concise",
+   "translated": "2407 of 2407"
+  },
+  {
+   "code": "es",
+   "native": "Español",
+   "english": "Spanish",
+   "group": "International",
+   "coverage": "Whole site + account",
+   "register": "Neutral international, tú",
+   "translated": "2407 of 2407"
+  },
+  {
+   "code": "pt",
+   "native": "Português",
+   "english": "Portuguese",
+   "group": "International",
+   "coverage": "Whole site + account",
+   "register": "Brazilian, você",
+   "translated": "2407 of 2407"
+  },
+  {
+   "code": "ru",
+   "native": "Русский",
+   "english": "Russian",
+   "group": "International",
+   "coverage": "Whole site + account",
+   "register": "вы",
+   "translated": "2407 of 2407"
   }
  ]
 }
