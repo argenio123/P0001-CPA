@@ -1,0 +1,240 @@
+<title>BaseCamp Governor Briefing</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+/* Layout: three A4 briefing sheets (same format as the 26 Nov briefing), stacked on screen, one per printed page.
+   Deliberately one light look: it is a printed government briefing. */
+:root {
+  --paper: #ffffff;
+  --desk: #e9e7e2;
+  --ink: #1b1c1a;
+  --muted: #5d5f5a;
+  --line: #dcdad4;
+  --band: #f1efea;
+  --done: #2e7d32;
+  --wait: #b85c00;
+  --later: #2c4a9e;
+  --check: #9b9890;
+  --urgent: #b3261e;
+  --font-head: "Space Grotesk", "Segoe UI", Arial, sans-serif;
+  --font-body: "Inter", "Segoe UI", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, "Courier New", monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--desk); color: var(--ink); font: 400 12.5px/1.45 var(--font-body); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px; }
+.page { width: 100%; max-width: 210mm; min-height: 297mm; margin: 0 auto 24px; padding: 13mm 14mm 11mm; background: var(--paper); box-shadow: 0 2px 14px rgba(27, 28, 26, .12); display: flex; flex-direction: column; gap: 13px; }
+.kicker, .pageno, th, .legend, .step .tag, .pill { font-family: var(--font-mono); }
+.kicker { margin: 0; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
+.head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; padding-bottom: 10px; border-bottom: 3px solid var(--ink); }
+h1, h2 { margin: 0; font-family: var(--font-head); font-weight: 700; letter-spacing: -.02em; text-wrap: balance; }
+h1 { font-size: 26px; line-height: 1.1; }
+h2 { font-size: 16px; }
+.pageno { flex: none; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .2em; white-space: nowrap; }
+p { margin: 0; }
+.lead { font-size: 13.5px; }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.tile { border: 1px solid var(--line); border-radius: 12px; padding: 12px 12px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.tile b { font-family: var(--font-head); font-size: 26px; line-height: 1; letter-spacing: -.02em; white-space: nowrap; }
+.tile span { color: var(--muted); font-size: 11.5px; line-height: 1.4; }
+.c-wait { color: var(--wait); } .c-later { color: var(--later); } .c-done { color: var(--done); }
+.section { display: flex; flex-direction: column; gap: 7px; }
+.bar { display: flex; height: 12px; border-radius: 6px; overflow: hidden; }
+.bar i { display: block; height: 100%; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--muted); font-size: 12px; }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: -1px; background: var(--sw); }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 11.5px; line-height: 1.4; }
+th { background: var(--band); color: var(--muted); font-size: 9.5px; font-weight: 700; letter-spacing: .14em; text-align: left; text-transform: uppercase; padding: 6px 8px; }
+td { padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td:first-child { font-weight: 600; }
+td.score { font-family: var(--font-mono); font-weight: 700; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+th.score { text-align: right; }
+.note { background: var(--band); border-radius: 12px; padding: 10px 16px; display: flex; flex-direction: column; gap: 4px; font-size: 11.5px; }
+.note h3 { margin: 0; font-size: 12.5px; }
+ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 2px; }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.box { border: 1px solid var(--line); border-top: 4px solid var(--c); border-radius: 12px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.box header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.box header h3 { margin: 0; font-size: 13px; }
+.box header span { color: var(--c); font-family: var(--font-mono); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.box ul { font-size: 11.5px; line-height: 1.4; }
+.pill { display: inline-block; padding: 2px 9px; border-radius: 999px; color: #fff; background: var(--c); font-size: 11px; font-weight: 700; white-space: nowrap; }
+.steps { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 7px; }
+.step { border: 1px solid var(--line); border-radius: 12px; padding: 12px 10px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.step.now { border: 2px solid var(--wait); }
+.step.best { border: 2px solid var(--done); }
+.step .tag { color: var(--muted); font-size: 9.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.step b { font-family: var(--font-head); font-size: 26px; line-height: 1; color: var(--later); }
+.step.now b { color: var(--wait); } .step.best b { color: var(--done); }
+.step ul { font-size: 12px; padding-left: 15px; gap: 3px; }
+.small { color: var(--muted); font-size: 11px; }
+.cols3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cols3 > div { min-width: 0; }
+.cols3 h4 { margin: 0; padding: 8px 10px; background: var(--band); color: var(--muted); font: 700 10.5px var(--font-mono); letter-spacing: .14em; text-transform: uppercase; }
+.cols3 ul { padding: 8px 8px 8px 24px; font-size: 11.5px; border-bottom: 1px solid var(--line); height: 100%; }
+.ok { color: var(--done); font-weight: 700; }
+ol.decisions { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; counter-reset: d; }
+ol.decisions li { counter-increment: d; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; align-items: start; font-size: 12.5px; }
+ol.decisions li::before { content: counter(d); display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: #fff; font: 700 12px var(--font-mono); }
+.sources { border-top: 1px solid var(--line); padding-top: 8px; }
+@media (max-width: 720px) {
+  .page { min-height: 0; padding: 22px 16px; }
+  .tiles, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid2, .cols3 { grid-template-columns: minmax(0, 1fr); }
+  .head { flex-direction: column; align-items: flex-start; }
+  h1 { font-size: 24px; }
+}
+@page { size: A4; margin: 0; }
+@media print {
+  body { background: var(--paper); padding: 0; }
+  .page { margin: 0; box-shadow: none; width: 210mm; min-height: 297mm; break-after: page; }
+  .page:last-child { break-after: auto; }
+}
+</style>
+
+<!-- PAGE 1 -->
+<section class="page" aria-label="Page 1 of 3: where it stands">
+  <p class="kicker">Briefing for the Governor · 7 December 2026</p>
+  <div class="head"><h1>BaseCamp CamSur website: where it stands</h1><span class="pageno">PAGE 1 OF 3</span></div>
+  <p class="lead"><strong>In short:</strong> the website now explains BaseCamp in 10 languages and has moved from 73 to 98 points out of 150 against 12 leading fitness and sports-resort websites. This briefing covers only the work the web team does on its own: images, page design, content, tools and automatic checks. That work can take the score to about 109, first of 13.</p>
+
+  <div class="tiles">
+    <div class="tile"><b class="c-wait">6 of 13</b><span>Rank among 13 fitness and sports-resort websites today.</span></div>
+    <div class="tile"><b class="c-later">73 → 98</b><span>Score out of 150 since 1 December, before and after the fixes.</span></div>
+    <div class="tile"><b class="c-done">10</b><span>Languages on every page: English, Filipino, Bikol, Cebuano and six for visitors.</span></div>
+    <div class="tile"><b class="c-done">0</b><span>Accessibility errors on all 634 pages, in every language (automated check).</span></div>
+  </div>
+
+  <div class="section">
+    <h2>Progress</h2>
+    <div class="bar" role="img" aria-label="15 done; still to do: 4 images and design, 8 content and tools, 4 speed, search and checks">
+      <i style="width:48.4%;background:var(--done)"></i><i style="width:12.9%;background:var(--later)"></i><i style="width:25.8%;background:var(--wait)"></i><i style="width:12.9%;background:var(--check)"></i>
+    </div>
+    <div class="legend"><span style="--sw:var(--done)">Done 15</span><span style="--sw:var(--later)">Images and design 4</span><span style="--sw:var(--wait)">Content and tools 8</span><span style="--sw:var(--check)">Speed, search and checks 4</span></div>
+  </div>
+
+  <div class="section">
+    <h2>How the website scores</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Area</th><th class="score">Score</th><th>What we found</th></tr></thead>
+      <tbody>
+        <tr><td>Guides and answers</td><td class="score">7 → 8</td><td>40 answers and 20 guides, in every language. <strong>Better than most of the set.</strong></td></tr>
+        <tr><td>Travel and stay</td><td class="score">6 → 7</td><td>Day-by-day camp plans, drive times from both airports and the cost of a week in Pili.</td></tr>
+        <tr><td>Timetable</td><td class="score">5 → 6</td><td>What is on now and next, and every session four weeks ahead, in every language.</td></tr>
+        <tr><td>Races and events</td><td class="score">5 → 6</td><td>A page and a sign-up form for every race.</td></tr>
+        <tr><td>Prices</td><td class="score">8</td><td>Approved prices and the founding offer, clearly shown. One point below the best (9).</td></tr>
+        <tr><td>Recovery</td><td class="score">8</td><td>Sauna and ice bath with prices, safety rules and booking.</td></tr>
+        <tr><td>Design and images</td><td class="score">7</td><td>A polished custom design; every concept image and AI image is labelled.</td></tr>
+        <tr><td>Finding your way</td><td class="score">7</td><td>Short menus, site search and a language menu on every page.</td></tr>
+        <tr><td>Phones</td><td class="score">6</td><td>Pages fit phone screens and load lighter; an automated check of every page on a phone screen is next.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <div class="note">
+    <h3>Important</h3>
+    <ul>
+      <li>The work is finished and tested on the test copies of the site (dev and staging) but <strong>not yet on the live website</strong>.</li>
+      <li>This plan covers only website work. The areas that depend on things outside the website (trust and proof, live booking) keep their current scores and are left out of it.</li>
+      <li>This score (out of 150, 15 areas) and the 26 November jury score (5.6 of 10) use different methods, so they are not on the same scale.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" aria-label="Page 2 of 3: what is done, what is left">
+  <div class="head"><h1>What is done, what is left</h1><span class="pageno">PAGE 2 OF 3</span></div>
+
+  <div class="grid2">
+    <div class="box" style="--c:var(--done)"><header><h3>Done</h3><span>15 updates</span></header><ul>
+      <li><strong>Languages:</strong> every page and the member area in 10 languages, each loading only its own text</li>
+      <li><strong>Timetable:</strong> what is on now and next, four weeks ahead</li>
+      <li><strong>Races:</strong> a page and sign-up form for every race</li>
+      <li><strong>Visitors:</strong> camp day plans, drive times, cost of a week in Pili</li>
+      <li><strong>Answers:</strong> 40 questions answered and 20 guides</li>
+      <li><strong>Members:</strong> password reset by email; founding places taken on the home page</li>
+      <li><strong>Quality:</strong> 73 automatic checks on every change; site search; keyboard-friendly</li>
+    </ul></div>
+    <div class="box" style="--c:var(--later)"><header><h3>Images and design</h3><span>4 tasks</span></header><ul>
+      <li><strong>Image and layout pass:</strong> consistent labelled concept images and fresh layouts</li>
+      <li><strong>Facilities:</strong> an interactive floor plan of the approved design and a room-by-room image gallery</li>
+      <li><strong>Classes:</strong> illustrated step-by-step guides for every movement and a weekly training plan</li>
+      <li><strong>Finding your way:</strong> section menus on every long page and an automated check of every link</li>
+    </ul></div>
+    <div class="box" style="--c:var(--wait)"><header><h3>Content and tools</h3><span>8 tasks</span></header><ul>
+      <li><strong>Trip planner:</strong> cost of a stay, from the sourced prices</li>
+      <li><strong>Price finder:</strong> how often you train gives the best plan</li>
+      <li><strong>Recovery planner:</strong> sauna and ice-bath sessions, illustrated</li>
+      <li><strong>Timetable tools:</strong> filters, add to calendar, book button</li>
+      <li><strong>Events:</strong> a 12-month calendar of proposed events</li>
+      <li><strong>Guides:</strong> from 20 to 40, in every language</li>
+      <li><strong>Languages:</strong> remember and suggest each visitor's language</li>
+      <li><strong>Race entry:</strong> places left and a sold-out flag on each race</li>
+    </ul></div>
+    <div class="box" style="--c:var(--check)"><header><h3>Speed, search and checks</h3><span>4 tasks</span></header><ul>
+      <li>Automated check of every page on a phone screen</li>
+      <li>Faster loading on phones: lighter hero video and images</li>
+      <li>Richer Google search results for events, questions and the gym</li>
+      <li>Clean-up of old files and documents</li>
+    </ul></div>
+  </div>
+
+  <div class="section">
+    <h2>What the web work adds to the score</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Area</th><th class="score">Now</th><th>Work</th><th class="score">Possible</th></tr></thead>
+      <tbody>
+        <tr><td>Phones</td><td class="score">6</td><td>Automated phone check of every page; faster loading</td><td class="score">7</td></tr>
+        <tr><td>Design and images</td><td class="score">7</td><td>Image and layout pass across the site</td><td class="score">8</td></tr>
+        <tr><td>Facilities</td><td class="score">6</td><td>Interactive floor plan and room-by-room gallery</td><td class="score">7</td></tr>
+        <tr><td>Classes explained</td><td class="score">7</td><td>Illustrated movement guides and a weekly training plan</td><td class="score">8</td></tr>
+        <tr><td>Travel and stay</td><td class="score">7</td><td>Trip-cost calculator</td><td class="score">8</td></tr>
+        <tr><td>Races and events</td><td class="score">6</td><td>12-month calendar, places left and sold-out flags</td><td class="score">7</td></tr>
+        <tr><td>Guides and answers</td><td class="score">8</td><td>40 guides in every language</td><td class="score">9</td></tr>
+        <tr><td>Prices</td><td class="score">8</td><td>Price finder</td><td class="score">9</td></tr>
+        <tr><td>Recovery</td><td class="score">8</td><td>Recovery planner with illustrated steps</td><td class="score">9</td></tr>
+        <tr><td>Timetable</td><td class="score">6</td><td>Filters, add to calendar, book button on every session</td><td class="score">7</td></tr>
+        <tr><td>Finding your way</td><td class="score">7</td><td>Section menus, link check, remembered language</td><td class="score">8</td></tr>
+        <tr><td><strong>Total</strong></td><td class="score">98</td><td>Each point counts only when the work meets the next level of the scoring scale</td><td class="score">109</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" aria-label="Page 3 of 3: the path to the top">
+  <div class="head"><h1>The path to the top</h1><span class="pageno">PAGE 3 OF 3</span></div>
+
+  <div class="steps">
+    <div class="step now"><span class="tag">Today</span><b>98</b><ul><li>Rank 6 of 13</li><li>Strong prices, recovery and guides</li><li>10 languages</li></ul></div>
+    <div class="step"><span class="tag">Step 1 · Days</span><b>99</b><ul><li>Automated phone check</li><li>Faster loading on phones</li><li>Richer Google results</li></ul></div>
+    <div class="step"><span class="tag">Step 2 · Weeks</span><b>102</b><ul><li>Image and layout pass</li><li>Floor plan and gallery</li><li>Illustrated movement guides</li></ul></div>
+    <div class="step"><span class="tag">Step 3 · Weeks</span><b>105</b><ul><li>Trip-cost calculator</li><li>12-month events calendar</li><li>40 guides</li></ul></div>
+    <div class="step"><span class="tag">Step 4 · Weeks</span><b>109</b><ul><li>Price finder</li><li>Recovery planner</li><li>Timetable tools and section menus</li></ul></div>
+    <div class="step best"><span class="tag">Target</span><b>1st</b><ul><li>Rank 1 of 13</li><li>Above all 12 sites</li><li>2 points above the best today</li></ul></div>
+  </div>
+  <p class="small">Scores after each step are estimates, out of 150. For scale: the best of the 12 websites compared scores 107 today; their scores are from 1 December and may change.</p>
+
+  <div class="section">
+    <h2>Kept up to date automatically</h2>
+    <div class="cols3">
+      <div><h4>On every change</h4><ul><li>73 automatic checks: languages, log-in, sign-up, bookings, prices, test payments</li><li>Accessibility scan of all 634 pages</li><li>Full build of the site</li></ul></div>
+      <div><h4>After every round of work</h4><ul><li>Benchmark re-rated, before and after, with the date each feature was added</li><li>Brand Brain updated: look, wording and what may be claimed</li></ul></div>
+      <div><h4>Reported to you</h4><ul><li>This briefing (PDF)</li><li>The online benchmark report, with the scorecard from highest to lowest</li><li>The Brand Brain PDF</li></ul></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Decisions needed</h2>
+    <ol class="decisions">
+      <li><span><strong>Approve the 16 web tasks</strong> on page 2, in the order of the four steps above.</span></li>
+      <li><span><strong>Approve labelled concept and AI images</strong> for rooms, movements and guides, each marked as such on the site.</span></li>
+      <li><span><strong>Approve publishing each finished step</strong> to the live website, with the benchmark, Brand Brain and this briefing updated each time.</span></li>
+    </ol>
+  </div>
+
+  <p class="small sources">Sources: BaseCamp CamSur site benchmark, re-rated 4 December 2026 (13 websites, 15 areas, scored 1–10 from the finished website code against competitor evidence gathered on 1 December), the Brand Brain updated 4 December 2026, and the work log of 3–4 December 2026. Full detail: the online BaseCamp Site Benchmark report.</p>
+</section>

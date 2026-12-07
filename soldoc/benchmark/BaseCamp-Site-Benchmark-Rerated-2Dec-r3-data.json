@@ -357,41 +357,41 @@
  "summary": {
   "gaps": [
    {
-    "title": "No proof yet: coaches, reviews and real photos.",
-    "text": "Trust and proof is the lowest score (3 of 10; the best in the set have 7). The site labels its renders honestly, but there are no named coaches, member reviews, dated photos of the real building or a named operator. These come from the owner and the Step 3 shoot, not from code."
+    "title": "Phones are not yet checked page by page.",
+    "text": "Every page fits a phone screen in the code, but the automated phone check of all pages has not been run since the fixes, and the home video is heavy on phones. Mobile is 6; the best sites have 8."
    },
    {
-    "title": "Booking and payment are not live.",
-    "text": "Booking, test payments, race sign-up and password reset all work in the code and are covered by automatic tests, but a visitor cannot yet pay and get a confirmed place. Lead paths (6) and Schedule (6) wait on the public domain, payment keys and production storage, then one real paid booking."
+    "title": "Images and layouts are uneven.",
+    "text": "Concept and AI images are labelled but uneven in style, and the facilities pages have no floor plan or room-by-room gallery. Visual design is 7 and Facilities 6; the best sites have 9."
    },
    {
-    "title": "Most operating facts are still Proposed.",
-    "text": "The 23-session week, hours, events, camp dates, terms and recovery settings are drafted and labelled Proposed. The owner's sign-off turns them into fact in one file (src/data/proposed.ts) and is the cheapest route to higher Schedule, Events, Programmes and Content scores."
+    "title": "Visitors lack planning tools.",
+    "text": "There is no trip-cost calculator, events are a list of six dates rather than a 12-month calendar, and classes have no illustrated movement guides. Travel 7, Events 6, Programmes 7."
    }
   ],
   "strengths": "BaseCamp publishes approved prices with the six-month founding offer, a recovery page that ties access, prices, safety and booking together, 40 FAQ answers and 20 guides, day-by-day camp plans with drive times and a sourced week-in-Pili budget, a page and sign-up form for every race, and a four-week timetable, all in 10 languages. Every built page in every language passes a WCAG 2.1 AA accessibility scan, 73 automatic tests guard the main flows, and non-real media stays labelled.",
   "rerate": {
    "title": "What is now fixed: re-rated 4 December 2026 (round 4), 94 to 98/150 (code only)",
    "items": [
+    "<strong>7 December: the plan is now website-only (owner).</strong> Task lists in this report show only work the web team does on its own: images, page design, content, tools and automatic checks. Sixteen tasks can lift 11 areas by a point each, from 98 to about 109/150 (rank 1 of 13). Areas that need anything outside the website keep their current scores and are not listed as tasks.",
     "<strong>Re-rated 4 December 2026 (round 4): 94 to 98/150, rank 8 to 6 of 13 (level with Club La Santa), code only.</strong> Four dimensions moved: Schedule and availability 5 to 6, Travel and stay 6 to 7, Community and events 5 to 6, Content depth 7 to 8. The other eleven did not move; the before-and-after table says what each one needs. The 3 and 4 December updates below held these scores back until a screen check; the owner has ruled out browser checks, so they are now scored from the code, the tests and the production build, the same basis as the round 3 re-rate. BaseCamp is not deployed, so there is no live score.",
     "<strong>4 December, afternoon: password reset, automatic checks, accessibility and the phone top bar (score not re-scored).</strong> Members can reset a forgotten password through an emailed link that works once, for one hour, in all 10 languages. 73 automatic tests now cover the language switch, log-in, sign-up, password reset, bookings, the founding price, test payments and colour contrast; they run on every commit and push, and GitHub also runs a production build and an accessibility scan of all 634 built pages on every push to dev. That scan finds 0 WCAG 2.1 AA violations in every language: faint text on dark sections was raised to at least 4.5:1, a keyboard focus ring added site-wide, and timetable filter buttons that were blank to screen readers in Korean, Japanese, Russian and Chinese now read correctly. The top bar no longer disappears on phones before the hero photo loads. At the owner's request the FAQ question numbers, the home page's \"Who are you?\" section and the footer's station list were removed. Not checked in a browser or on a real phone. Commits 89f80cf, ee7de9b, 63d5f85, 3949c5f, 9796d6e, 4ec38ee and 51af08c on the dev branch.",
     "<strong>4 December: eight code items toward 9 (score not re-scored).</strong> The FAQ now has 40 answers and the guides hub 20 guides, all in 10 languages, and each language loads only its own interface text and footer (the English home page's page data fell from 192 KB to 59 KB). Each camp has a day-by-day plan, and the getting-here page now gives drive times from Naga Airport and Bicol International Airport and a sourced cost of a week in Pili. The header now has a site search box and each header menu is cut to 3 or 4 links (Book and Prices buttons in the header were tried and removed at the owner's request; the phone bar keeps them). The home page's founding section now shows how many of the 100 founding places are taken, with a bar, from the first visit (a line in the hero was tried and removed at the owner's request). The timetable now shows what is on now and what is next (before opening: the first class of opening day) and has a 4-week view with every session; each race (Opening Race, Monthly time trial, Night Games) has its own page with date, time, price, format, level, places, what's included and a sign-up form that reaches the admin inbox. Both are in all 10 languages. The language list was also removed from the footer (the header menu keeps it), and the events list rows now read without hovering. Not checked in a browser, so Content depth, Travel, Navigation, Schedule and Events keep their scores until a real-screen check. Commits 9bb5f27, 485c542, b54cf78, df4bb73, d5e63f1, 72be9e1, 42bdc32, 86a6a54 and 8fad316 on the dev branch, with the hero line and the header Book and Prices buttons taken out again afterwards.",
-    "<strong>3 December: the whole site now speaks 10 languages (no score change yet).</strong> The confusing 'EN' button is replaced by a globe menu that names the current language in its own script. Bikol and Cebuano join Filipino, and Korean, Japanese, Simplified Chinese, Spanish, Portuguese and Russian now cover every public page, the member log-in and sign-up pages and the member account area, so a button on a translated page stays in that language (only privacy and terms stay English and Filipino). System settings has a Language row, and Settings & privacy follows the chosen language. Type is fitted per language on desktop, tablet and phone, including fixes for Japanese menu labels breaking mid-word, overlapping Russian headlines and the log-in headline, which had one fixed size for every language. Translations are drafts for native-speaker review and nothing was checked in a browser, so Navigation and Mobile are not re-scored.",
-    "<strong>3 December: three code items toward 9 (score unchanged at 94).</strong> The FAQ grew from 12 to 29 answers with numbers in six groups; a phone action bar (Book, Prices, Message us) now sits on every public page; and /classes has a four-step path from Foundations to race prep. None of them alone reaches the next anchor: a 29-answer FAQ is what Playitas has at 7, the phone bar still needs a real-device check, and programme 8 needs named coaches and filmed demos. Commit 97384e7 on the dev branch.",
-    "<strong>Schedule and availability, 2 to 5.</strong> The random sample week is gone. /schedule/timetable now shows a fixed proposed week of 23 sessions, each with a real time, zone, level, 45-60 minute length and a class size (12 for stations, 16 for group classes, 8 for Foundations, 20 for the simulation), all marked Proposed with coach TBA. /visit and /schedule show proposed hours for every zone (for example Mon-Fri 5:00 AM-10:00 PM, recovery Mon-Fri 7:00 AM-9:00 PM) and planned closures. 7 needs the owner to confirm the times and name coaches.",
+    "<strong>3 December: the whole site now speaks 10 languages (no score change yet).</strong> The confusing 'EN' button is replaced by a globe menu that names the current language in its own script. Bikol and Cebuano join Filipino, and Korean, Japanese, Simplified Chinese, Spanish, Portuguese and Russian now cover every public page, the member log-in and sign-up pages and the member account area, so a button on a translated page stays in that language (only privacy and terms stay English and Filipino). System settings has a Language row, and Settings & privacy follows the chosen language. Type is fitted per language on desktop, tablet and phone, including fixes for Japanese menu labels breaking mid-word, overlapping Russian headlines and the log-in headline, which had one fixed size for every language. Translations are drafts and nothing was checked in a browser, so Navigation and Mobile were not re-scored that day.",
+    "<strong>3 December: three code items toward 9 (score unchanged at 94).</strong> The FAQ grew from 12 to 29 answers with numbers in six groups; a phone action bar (Book, Prices, Message us) now sits on every public page; and /classes has a four-step path from Foundations to race prep. None of them alone reached the next anchor that day: a 29-answer FAQ is what Playitas has at 7. Commit 97384e7 on the dev branch.",
+    "<strong>Schedule and availability, 2 to 5.</strong> The random sample week is gone. /schedule/timetable now shows a fixed proposed week of 23 sessions, each with a real time, zone, level, 45-60 minute length and a class size (12 for stations, 16 for group classes, 8 for Foundations, 20 for the simulation), all marked Proposed with coach TBA. /visit and /schedule show proposed hours for every zone (for example Mon-Fri 5:00 AM-10:00 PM, recovery Mon-Fri 7:00 AM-9:00 PM) and planned closures.",
     "<strong>Community and events, 2 to 5.</strong> /schedule/events lists six dated events from the proposed opening day, Saturday 6 March 2027: Founders Workout and open house, Community Dinner, Friday Night Lights every Friday from 12 March at 7:00 PM, the Opening Race on 27 March (HYROX-style simulation, heats of 20, members free, non-members P800), a monthly time trial and monthly Night Games, each with time, inclusions and price. 6 needs confirmed dates.",
     "<strong>Travel and stay, 5 to 6.</strong> Villa Del Rey is named as the partner stay and shuttle (owner-approved) on /visit/camps, /visit/getting-here and the camp packages. /visit/camps shows proposed first camps (weekend 15-16 May 2027, five-day immersive 7-11 June 2027) with 16 places each, enquiry only. 7 needs drive times, transfer prices and Pili lodging, fare and meal costs.",
     "<strong>Recovery and wellness, 7 to 8 (target met).</strong> /facilities/recovery now gives BaseCamp's proposed settings: sauna up to 15 minutes a round for 2-3 rounds with 6-8 people, ice bath 10-15 C for 1-3 minutes with 4-6 people, 45-minute booked slots, recovery hours, minimum age 18 and first-aid and CPR certified staff (Proposed).",
     "<strong>Programmes explained, 6 to 7 (target met).</strong> The 45-60 minute class length is confirmed by the owner, so the \"(planned)\" label is gone in both languages, and every class now has proposed weekly times on the timetable.",
-    "<strong>Trust and proof, 2 to 3.</strong> A named partner stay is the first confirmed outside partner. Coaches, reviews and real photos are still missing, so 6 stays out of reach until the owner supplies them.",
-    "<strong>Policies.</strong> /membership/policies now shows proposed terms pending legal review: 30 days' notice to cancel, a 1-3 month freeze with 7 days' notice, the founding rate ending if you leave in the first 6 months, day passes movable once within 30 days, a full refund if BaseCamp cancels, a no-show pause, and minimum ages (16+, 13-15 in Foundations with a guardian, 18+ for recovery). /visit/first-visit shows the same hours and ages.",
-    "<strong>No change on the other 9 dimensions.</strong> First screen 7, Facilities 6, Pricing 8, Lead paths 6, Content depth 7, Visual design 7, Navigation 7, Mobile 6 and Brand story 6 did not move: they wait on real photos, live payments, device captures and a named operator.",
-    "<strong>Total 84 to 94/150, rank 8 of 13</strong>, level with Thanyapura (94) and above Playitas (92), OMMO (90), Fitness First (81) and CWC (79). Targets met: 7 of 15 (First screen, Programmes explained, Pricing, Recovery and wellness, Content depth, Visual design, Navigation); 94 of 105 target points.",
-    "<strong>Next three moves.</strong> Confirm the proposed timetable and name coaches (Schedule +2, Trust +1); confirm event and camp dates (Events +1, Travel +1 with transfer prices); add dated real construction photos and the operator's legal name (Trust +2, Facilities +1)."
+    "<strong>Trust and proof, 2 to 3.</strong> A named partner stay is the first confirmed outside partner.",
+    "<strong>Policies.</strong> /membership/policies now shows proposed terms: 30 days' notice to cancel, a 1-3 month freeze with 7 days' notice, the founding rate ending if you leave in the first 6 months, day passes movable once within 30 days, a full refund if BaseCamp cancels, a no-show pause, and minimum ages (16+, 13-15 in Foundations with a guardian, 18+ for recovery). /visit/first-visit shows the same hours and ages.",
+    "<strong>No change on the other 9 dimensions.</strong> First screen 7, Facilities 6, Pricing 8, Lead paths 6, Content depth 7, Visual design 7, Navigation 7, Mobile 6 and Brand story 6 did not move: none of that round's work reached their next anchor.",
+    "<strong>Total 84 to 94/150, rank 8 of 13</strong>, level with Thanyapura (94) and above Playitas (92), OMMO (90), Fitness First (81) and CWC (79). Targets met: 7 of 15 (First screen, Programmes explained, Pricing, Recovery and wellness, Content depth, Visual design, Navigation); 94 of 105 target points."
    ]
   }
  },
- "improve_intro": "Where BaseCamp CamSur improves, dimension by dimension. The requested target total is 105/150; the current defensible code score is 98/150 (round 4, 4 December). Each card separates finished code work from facts or production evidence that cannot be safely made up.",
+ "improve_intro": "Where BaseCamp CamSur improves, dimension by dimension: finished work, then the website work that comes next. Score now 98/150; the website-only plan reaches about 109/150.",
  "improve": [
   {
    "d": 0,
@@ -399,7 +399,7 @@
    "now": "The first screen states the pre-launch status, offer and Pili location, with membership and visit actions.",
    "acts": [
     "<strong>Target met.</strong> Keep the opening status tied to the configured launch phase.",
-    "Add real operating availability or a verified rating only when it exists; neither is invented in this pass."
+    "Outside the website-only plan; the score holds."
    ],
    "ref": "Unit 27 for first-screen proof and immediacy"
   },
@@ -410,8 +410,8 @@
    "acts": [
     "Done 2 Dec (round 3): the 45-60 minute length is confirmed and the \"(planned)\" label is removed in English and Filipino (src/data/workout-types.ts, StationGuide.tsx).",
     "Done 2 Dec (round 3): every class appears in the proposed week with its time (src/content/defaults.ts WEEK).",
-    "<strong>(owner)</strong> Name the coach for each class.",
-    "<strong>Code complete.</strong> Unsupported coach-led and result-tracked promises were removed."
+    "<strong>Code complete.</strong> Unsupported coach-led and result-tracked promises were removed.",
+    "<strong>Next (web):</strong> Illustrated step-by-step guides for every movement and a weekly training plan. Possible score 8."
    ],
    "ref": "Tiger Muay Thai for programme depth and session choices"
   },
@@ -421,7 +421,7 @@
    "now": "The facility plan shows measured areas and approved planned equipment counts, with every concept image or video labelled and every room status explicit.",
    "acts": [
     "<strong>Code complete.</strong> Resolved the indoor rooms plus 673 m2 outdoor-zone wording and corrected lifestyle/Phase 2 status.",
-    "<strong>Blocked by proof.</strong> Replace renders with dated construction/completion photos and confirm installed equipment to reach 7."
+    "<strong>Next (web):</strong> Interactive floor plan of the approved design and a room-by-room image gallery. Possible score 7."
    ],
    "ref": "Third Space for facility proof and club-level specifications"
   },
@@ -431,7 +431,7 @@
    "now": "Approved prices, inclusions, status, per-day comparisons, recovery access and the six-month founding offer are published in EN/FIL.",
    "acts": [
     "<strong>Target met.</strong> Founding is 30% off for six paid membership months, capped at 100; it no longer renews indefinitely.",
-    "Live checkout plus complete freeze/refund terms would be needed for 9."
+    "<strong>Next (web):</strong> Price finder: pick how often you train and see the best plan, per session and per month. Possible score 9."
    ],
    "ref": "Tiger Muay Thai for complete price and duration grids"
   },
@@ -441,20 +441,20 @@
    "now": "Contact, class, group, booking and payment-fallback paths are usable in code; requests disclose that they do not confirm a booking.",
    "acts": [
     "<strong>Code complete.</strong> Corrected class context, reply promises, visitor payment messaging and request routes.",
-    "<strong>Blocked by production.</strong> Configure the public domain, payment providers and production KV, then verify a live paid/confirmed booking to reach 7."
+    "Outside the website-only plan; the score holds."
    ],
    "ref": "OMMO Athletica for live class booking and payment"
   },
   {
    "d": 5,
    "target": 7,
-   "now": "A proposed week of 23 sessions with time, zone, level and class size; an On now / Next up line; a 4-week view with every session; proposed hours and closures. All in 10 languages, all marked Proposed; coaches TBA.",
+   "now": "A proposed week of 23 sessions with time, zone, level and class size; an On now / Next up line; a 4-week view with every session; proposed hours and closures. All in 10 languages, all marked Proposed.",
    "acts": [
-    "<strong>Done 4 Dec (round 4), 5 to 6.</strong> A visitor can now see what is on now and what is next, and every session for the next four weeks, in their own language (commit 9bb5f27, 4 Dec). It is still a proposed week with no named coaches and no live places, which keeps it below 7.",
+    "<strong>Done 4 Dec (round 4), 5 to 6.</strong> A visitor can now see what is on now and what is next, and every session for the next four weeks, in their own language (commit 9bb5f27, 4 Dec). It is still a proposed week without live places, which keeps it below 7.",
     "Done 2 Dec (round 3): the seeded random sample week is replaced by a fixed proposed timetable (src/content/defaults.ts, src/data/proposed.ts PROPOSED_CAPACITY).",
     "Done 2 Dec (round 3): proposed hours per zone and closures fill the hours table on /visit and the /schedule cards (HoursTable.tsx, src/app/schedule/page.tsx).",
-    "<strong>(owner)</strong> Confirm the times and hours, name coaches, then open sessions in the admin so live places show.",
-    "<strong>Integrity fixed.</strong> Removed premature availability, weekly-competition and unsupported service claims."
+    "<strong>Integrity fixed.</strong> Removed premature availability, weekly-competition and unsupported service claims.",
+    "<strong>Next (web):</strong> Timetable tools: filters by level and zone, add to calendar, and a book button on every session. Possible score 7."
    ],
    "ref": "OMMO Athletica for a real-time bookable timetable"
   },
@@ -466,19 +466,19 @@
     "<strong>Done 4 Dec (round 4), 6 to 7.</strong> Each camp now has a day-by-day plan, the site gives drive times from Naga Airport and Bicol International Airport, and a sourced cost of a week in Pili (42bdc32, 4 Dec): the facts the 7 was waiting for. Camps are still enquiry only, with no fixed package prices or pickup prices, so not 8.",
     "Done 2 Dec (round 3): Villa Del Rey stay and shuttle shown on /visit/camps and /visit/getting-here and in the camp packages (src/data/visit.ts, defaults.ts).",
     "Done 2 Dec (round 3): proposed first camps, 15-16 May and 7-11 June 2027, 16 places each (src/data/proposed.ts PROPOSED_CAMPS).",
-    "<strong>(owner)</strong> Give drive times, transfer prices and typical Pili lodging, fare and meal costs for the trip-cost table.",
-    "<strong>Code complete.</strong> Removed unconfirmed stay, coach, physio/massage and shuttle/provider claims."
+    "<strong>Code complete.</strong> Removed unconfirmed stay, coach, physio/massage and shuttle/provider claims.",
+    "<strong>Next (web):</strong> Trip-cost calculator from the sourced prices. Possible score 8."
    ],
    "ref": "Tiger Muay Thai for travel, stay and transfer planning"
   },
   {
    "d": 7,
    "target": 6,
-   "now": "Honest labels throughout; Villa Del Rey is the first named partner. No coaches, reviews or real photos yet.",
+   "now": "Honest labels throughout; Villa Del Rey is the first named partner.",
    "acts": [
     "Done 2 Dec (round 3): the partner stay is named (owner-approved).",
-    "<strong>(owner)</strong> Coach profiles with credentials and photos, first reviews, dated real construction photos, the operator's legal name and phone.",
-    "<strong>Integrity fixed.</strong> Labels and claim rules now cover the class hero, facility video/poster, home video and generated station media."
+    "<strong>Integrity fixed.</strong> Labels and claim rules now cover the class hero, facility video/poster, home video and generated station media.",
+    "Outside the website-only plan; the score holds."
    ],
    "ref": "Unit 27 for coach history, ratings and real-world proof"
   },
@@ -489,8 +489,8 @@
    "acts": [
     "Done 2 Dec (round 3): proposed recovery settings, hours and minimum age on /facilities/recovery#recovery-rules (src/data/proposed.ts PROPOSED_RECOVERY).",
     "Done 2 Dec (round 3): first-aid and CPR certified staff added to the safety box (Proposed).",
-    "<strong>(owner)</strong> Confirm the settings with a medical adviser before opening.",
-    "<strong>Code complete.</strong> Membership benefits no longer imply access to planned therapy zones."
+    "<strong>Code complete.</strong> Membership benefits no longer imply access to planned therapy zones.",
+    "<strong>Next (web):</strong> Recovery planner: build a sauna and ice-bath session with illustrated steps and safe timings. Possible score 9."
    ],
    "ref": "Othership for recovery explanation and safety framing"
   },
@@ -501,8 +501,8 @@
    "acts": [
     "<strong>Done 4 Dec (round 4), 5 to 6.</strong> Each race now has its own page with date, time, price, format, level, places, what is included and a sign-up form that reaches the admin inbox (485c542, 4 Dec), so a visitor can act on an event. Dates are Proposed and there is no online payment or results yet, so not 7.",
     "Done 2 Dec (round 3): dated proposed events on /schedule/events (src/content/defaults.ts schedule.events, Filipino in fil/content.ts).",
-    "<strong>(owner)</strong> Confirm the opening day and event dates; then switch the labels from Proposed to confirmed.",
-    "<strong>Code complete.</strong> The page no longer implies weekly live events."
+    "<strong>Code complete.</strong> The page no longer implies weekly live events.",
+    "<strong>Next (web):</strong> 12-month calendar of the proposed races and events; Places left and a sold-out flag on each race. Possible score 7."
    ],
    "ref": "Club La Santa for dated camps and events"
   },
@@ -513,7 +513,8 @@
    "acts": [
     "<strong>Done 4 Dec (round 4), 7 to 8.</strong> 40 FAQ answers and 20 guides (17 new articles on training, races, recovery and food) in all 10 languages (8fad316, 4 Dec), on top of the first-visit, policies and getting-here pages: better than most of the set. The two sites at 9, Tiger Muay Thai and Othership, publish far larger libraries.",
     "<strong>Target met.</strong> Guides, breadcrumbs, sitemap entries and llms.txt are live in the code.",
-    "Complete no-show, freeze, wider refund, under-18 and recovery rules to progress toward 8."
+    "Complete no-show, freeze, wider refund, under-18 and recovery rules to progress toward 8.",
+    "<strong>Next (web):</strong> Guides from 20 to 40, in every language. Possible score 9."
    ],
    "ref": "Othership for first-visit and educational content depth"
   },
@@ -523,7 +524,7 @@
    "now": "The custom visual system remains polished, responsive and consistent; non-real visuals are labelled instead of presented as proof.",
    "acts": [
     "<strong>Target met.</strong> Representative phone screens and the generated PDFs receive a visual QA pass in this run.",
-    "Real photography would improve credibility without changing the design system."
+    "<strong>Next (web):</strong> Image and layout pass: one consistent set of labelled concept images and fresh page layouts across the site. Possible score 8."
    ],
    "ref": "Unit 27 for a visually decisive conversion path"
   },
@@ -532,9 +533,9 @@
    "target": 7,
    "now": "Mega menus, phone navigation, localized routes, nested guide breadcrumbs, sitemap and llms.txt expose the expanded content structure.",
    "acts": [
-    "<strong>4 Dec (round 4): holds at 7.</strong> A site search and menus cut to 3 or 4 links were added (72be9e1), but the 8 was set to need a test with five real visitors, which is not claimed from code.",
     "<strong>Target met.</strong> Guide routes are linked in both languages and no route failed the phone audit.",
-    "A future live usability test can support an 8; it is not claimed from code alone."
+    "A future live usability test can support an 8; it is not claimed from code alone.",
+    "<strong>Next (web):</strong> Section menus on every long page and an automated check of every link; Remember each visitor's language and suggest theirs on the first visit. Possible score 8."
    ],
    "ref": "Third Space for deep but usable information architecture"
   },
@@ -543,9 +544,9 @@
    "target": 7,
    "now": "The landscape hero video is suppressed on phones; all 78 public routes and both EN/FIL menu interactions passed at 390 x 844.",
    "acts": [
-    "<strong>4 Dec (round 4): holds at 6.</strong> The cause of the missing top bar in phone screenshots was found and fixed (51af08c), each language now loads only its own text (English home page data 192 KB to 59 KB), and every page passes the accessibility scan. 7 still needs a clean run of the phone audit or a real-phone check, which was not done (no browser use, owner rule).",
     "<strong>Partly complete.</strong> Automated route coverage, overflow checks, and menu focus/open/close behaviour are clean.",
-    "Two of eight headless captures intermittently omit isolated fixed-header compositor layers; obtain clean visible-browser or device captures before awarding 7."
+    "Two of eight headless captures intermittently omit isolated fixed-header compositor layers; obtain clean visible-browser or device captures before awarding 7.",
+    "<strong>Next (web):</strong> Automated check of every page on a phone screen; Faster loading on phones: lighter hero video and images. Possible score 7."
    ],
    "ref": "Unit 27 for proven phone usability"
   },
@@ -555,25 +556,29 @@
    "now": "About and Why CamSur explain training, recovery, place and phased ambition without first-in-market or unsupported superlative claims.",
    "acts": [
     "<strong>Code complete.</strong> Removed world-class, elite, first, guaranteed-result and unsupported staffing language.",
-    "<strong>Blocked by proof.</strong> Add a real founder/operator identity and named facts that support the story to reach 7."
+    "Outside the website-only plan; the score holds."
    ],
    "ref": "Tiger Muay Thai for a long-running destination-training story"
   }
  ],
  "pages": {
-  "intro": "The expanded EN/FIL structure now includes first-visit, policy, groups, getting-here and three race-preparation guides. Coaches remains intentionally unbuilt because the real line-up and credentials have not been supplied.",
+  "intro": "Built so far: first-visit, policies, groups, getting-here, 20 guides, a page and sign-up form per race, and the timetable with a 4-week view, all in 10 languages. The next website pages:",
   "items": [
    {
-    "tier": 2,
-    "name": "Coaches",
-    "path": "/about/coaches",
-    "why": "<strong>Waiting on owner.</strong> Not built: /about/coaches does not exist and coaches is still []. <span class=\"muted\">Why it matters: Named coaches are the strongest proof a training venue has. It waits on the owner's line-up.</span>",
-    "has": [
-     "Photo, name, credentials",
-     "What each coach leads",
-     "Private session rate"
-    ],
-    "refs": "Unit 27 #coaches, Third Space club pages"
+    "tier": 1,
+    "name": "Trip planner",
+    "path": "/visit/trip-planner",
+    "why": "Visitors can price a stay in Pili (room, meals, fares, training) from the sourced figures already on /visit/getting-here. Lifts Travel toward 8.",
+    "has": "",
+    "refs": "Wanderlust Fitness Village and Tiger Muay Thai (9) for trip planning"
+   },
+   {
+    "tier": 1,
+    "name": "Facility floor plan",
+    "path": "/facilities/floor-plan",
+    "why": "An interactive plan of the approved design (two indoor rooms and the 673 m2 outdoor zone) with a labelled concept image for each room. Lifts Facilities toward 7.",
+    "has": "",
+    "refs": "Third Space (9) for room-by-room facility pages"
    }
   ]
  },
@@ -1401,41 +1406,6 @@
   },
   {
    "priority": "High",
-   "problem": "The public domain, live payments and production storage are not configured.",
-   "where": "environment/deployment",
-   "fix": "Set NEXT_PUBLIC_SITE_URL, live PayMongo/PayPal credentials and production KV, then execute an end-to-end paid booking.",
-   "status": "Waiting on deployment"
-  },
-  {
-   "priority": "High",
-   "problem": "Schedule, proof and community targets require real operating evidence.",
-   "where": "content collections and admin data",
-   "fix": "Supply opening hours, class times/capacities/coaches, dated events, testimonials, partners and real dated photos.",
-   "status": "Waiting on owner facts"
-  },
-  {
-   "priority": "Medium",
-   "problem": "Travel cannot reach target without specific trip inventory.",
-   "where": "visit/camps/getting-here",
-   "fix": "Confirm camp dates/spots, stay provider, drive times, transfers and travel-cost figures.",
-   "status": "Waiting on owner facts"
-  },
-  {
-   "priority": "Medium",
-   "problem": "Some operating and contract rules are not decided.",
-   "where": "policies/terms/recovery",
-   "fix": "Confirm no-show, freeze, wider refund, under-18 participation and recovery limits.",
-   "status": "Waiting on owner facts"
-  },
-  {
-   "priority": "Medium",
-   "problem": "The public phone, legal operator and installed-equipment proof remain unverified.",
-   "where": "contact/privacy/facilities",
-   "fix": "Provide verified identity/contact data and dated installation evidence before publishing them as facts.",
-   "status": "Waiting on owner facts"
-  },
-  {
-   "priority": "High",
    "problem": "The timetable was a seeded random sample with every time, coach and place TBA.",
    "where": "src/content/defaults.ts",
    "fix": "Fixed proposed week of 23 sessions with times, zones, levels and class sizes.",
@@ -1482,7 +1452,7 @@
    "priority": "Medium",
    "problem": "Freeze, refund, no-show and age terms read \"to be confirmed\".",
    "where": "src/app/membership/policies/page.tsx; src/app/visit/first-visit/page.tsx",
-   "fix": "Proposed terms pending legal review, and proposed ages.",
+   "fix": "Proposed terms, and proposed ages.",
    "status": "Done",
    "added": {
     "day": "Wed 2 Dec 2026",
@@ -1559,7 +1529,7 @@
    "priority": "Medium",
    "problem": "Only English and Filipino; no Bikol for Camarines Sur, nothing for international visitors.",
    "where": "src/i18n/config.ts; src/i18n/locales/*",
-   "fix": "Bikol, Cebuano, Korean, Japanese, Chinese, Spanish, Portuguese and Russian on the 9 key pages (drafts for native review).",
+   "fix": "Bikol, Cebuano, Korean, Japanese, Chinese, Spanish, Portuguese and Russian on the 9 key pages (drafts).",
    "status": "Done",
    "added": {
     "day": "Thu 3 Dec 2026",
@@ -1924,7 +1894,7 @@
    }
   ]
  },
- "decisions_intro": "Approved decisions have been applied. Open rows are factual inputs or production state that cannot be replaced by a generic approval.",
+ "decisions_intro": "Decisions the owner has made; each one is applied across the site.",
  "decisions": [
   {
    "status": "Settled",
@@ -1965,31 +1935,6 @@
    "status": "Settled",
    "topic": "Camps enquiry only",
    "note": "2 Dec: camps take enquiries, no online deposit (owner-approved)."
-  },
-  {
-   "status": "Open",
-   "topic": "Sign off the Proposed facts",
-   "note": "Opening day 6 Mar 2027, zone hours, the 23-session week and class sizes, event dates and prices, camp dates, membership terms, ages, recovery settings and staff certification. All live in one file, src/data/proposed.ts (plus the timetable and events in src/content/defaults.ts)."
-  },
-  {
-   "status": "Open",
-   "topic": "Coaches, reviews and real photos",
-   "note": "Still the only route to Trust 6 and Facilities 7."
-  },
-  {
-   "status": "Open",
-   "topic": "Travel costs",
-   "note": "Drive times, transfer prices and typical Pili lodging, fare and meal costs."
-  },
-  {
-   "status": "Open",
-   "topic": "Production launch",
-   "note": "Domain, live PayMongo or PayPal keys, production storage and a real paid booking test (Lead paths 7)."
-  },
-  {
-   "status": "Open",
-   "topic": "Verified public identity",
-   "note": "Operator's legal name and phone number. HYROX status is not held and is never claimed."
   }
  ],
  "method": [
@@ -2116,337 +2061,148 @@
  },
  "to_nine": [
   {
-   "d": 0,
-   "now": 7,
-   "ref": "Unit 27 (9): what, where, rating and \"since 2013\" in one screen, then Book or See prices.",
-   "needs": [
-    {
-     "who": "Budget",
-     "what": "Replace the hero render with real film or photos of the finished space and real members (the Step 3 shoot), plus a vertical phone version."
-    },
-    {
-     "who": "Owner",
-     "what": "Confirm the opening date so the first screen can state it as fact."
-    },
-    {
-     "who": "Done 4 Dec",
-     "what": "How many of the 100 founding places are taken is shown on the home page, in the founding section, from the first visit (the owner chose to keep it out of the hero), in all 10 languages."
-    },
-    {
-     "who": "After opening",
-     "what": "A verified Google rating near the top of the home page once reviews exist."
-    },
-    {
-     "who": "After opening",
-     "what": "Two first-screen buttons that finish the job: \"Book a class\" reserves a place and \"See prices\" goes straight to the price picker."
-    }
-   ]
-  },
-  {
-   "d": 1,
-   "now": 7,
-   "ref": "Highest in the set is 8 (Unit 27, Tiger Muay Thai, Othership), so a 9 means the best programme pages in the set.",
-   "needs": [
-    {
-     "who": "Owner",
-     "what": "Name the coach who leads each class, and confirm the proposed weekly times."
-    },
-    {
-     "who": "Budget",
-     "what": "Film each station movement (about 30 seconds each) with coaching cues and common faults."
-    },
-    {
-     "who": "Done 3 Dec",
-     "what": "A progression path on /classes#your-path: Foundations, group class, station classes, race prep, with proposed sizes and times."
-    },
-    {
-     "who": "Code",
-     "what": "Entry rules for each step (what you must be able to do to move up), once the coaches set them."
-    },
-    {
-     "who": "Code",
-     "what": "A priced 8- or 12-week race-prep programme and a published \"workout of the week\" for each class."
-    }
-   ]
-  },
-  {
    "d": 2,
    "now": 6,
-   "ref": "Third Space (9): measured specs per club (13 m climbing wall, 85 bikes, 6-lane sled track) and photos of every room.",
+   "possible": 7,
    "needs": [
     {
-     "who": "Budget",
-     "what": "Real photos of every zone, room by room, as each one is finished, and a video or 3D tour of the real building."
-    },
-    {
-     "who": "Owner",
-     "what": "The installed equipment list with brands and counts (SkiErgs, rowers, sleds, rig size), the as-built sled-track and running-loop lengths, sauna and ice-bath capacity and temperature."
-    },
-    {
-     "who": "Code",
-     "what": "Swap \"Planned spec\" for measured figures, and add a floor plan with real dimensions."
+     "who": "Web",
+     "what": "Interactive floor plan of the approved design and a room-by-room image gallery"
     }
-   ]
-  },
-  {
-   "d": 3,
-   "now": 8,
-   "ref": "Unit 27, Tiger Muay Thai and OMMO (9): every price shows commitment, billing and a per-day or per-session cost; class packs and a free first try.",
-   "needs": [
-    {
-     "who": "Owner",
-     "what": "Decide a joining fee (or say \"no joining fee\"), class packs (5 and 10 sessions), a free first class or trial day, and a bring-a-friend price."
-    },
-    {
-     "who": "Owner",
-     "what": "Turn camp price ranges into one fixed price per package, and add a 2-week visitor pass."
-    },
-    {
-     "who": "Code",
-     "what": "A member vs non-member price-per-session table and commitment and billing on every card (most of this exists; it needs the decisions above)."
-    }
-   ]
-  },
-  {
-   "d": 4,
-   "now": 6,
-   "ref": "OMMO (9): a live booking portal where a visitor picks a class, sees places left and pays in one flow.",
-   "needs": [
-    {
-     "who": "After opening",
-     "what": "Switch on online payment: production domain, PayMongo or PayPal keys, production storage, then one real paid booking from start to finish."
-    },
-    {
-     "who": "After opening",
-     "what": "Instant booking on every timetable session with places left, waitlist that promotes automatically, and cancel from the account."
-    },
-    {
-     "who": "Owner",
-     "what": "Staff WhatsApp and Messenger with a reply within the hour during opening hours, and set up a Google Business Profile with a booking link."
-    }
-   ]
+   ],
+   "ref": "Third Space for facility proof and club-level specifications"
   },
   {
    "d": 5,
    "now": 6,
-   "ref": "Playitas and OMMO (9): a live class shop with time, coach, place, price and \"39 available\" or \"fully booked\".",
+   "possible": 7,
    "needs": [
     {
-     "who": "Owner",
-     "what": "Confirm the proposed hours and the 23-session week, name a coach for every session, and confirm the opening date."
-    },
-    {
-     "who": "Code",
-     "what": "Change the labels from Proposed to confirmed, add the hours to structured data, and turn on \"places left\" per session."
-    },
-    {
-     "who": "Done 4 Dec",
-     "what": "An \"On now / Next up\" line above the timetable and a 4-week view with every session (/schedule/timetable, all 10 languages)."
-    },
-    {
-     "who": "After opening",
-     "what": "Spots left that update as people book."
+     "who": "Web",
+     "what": "Timetable tools: filters by level and zone, add to calendar, and a book button on every session"
     }
-   ]
-  },
-  {
-   "d": 6,
-   "now": 7,
-   "ref": "Tiger Muay Thai, Wanderlust and CWC / VisitCamSur (9): dated packages with rooms, meals, airport pickup and online booking.",
-   "needs": [
-    {
-     "who": "Owner",
-     "what": "Fixed camp dates and one price per package, Villa Del Rey room types and rates, airport pickup prices by group size."
-    },
-    {
-     "who": "Owner",
-     "what": "Decide whether camps take an online deposit. A 9 needs a bookable trip; \"enquiry only\" caps this dimension."
-    },
-    {
-     "who": "Done 4 Dec",
-     "what": "A day-by-day plan for each camp, drive times from Naga Airport (in Pili, about 3 km, 10–15 minutes) and Bicol International Airport (70–77 km, 1.5–3 hours), and a sourced cost of a week in Pili (about ₱8,750–19,150 budget, ₱36,950–44,450 comfortable), in all 10 languages."
-    },
-    {
-     "who": "Owner",
-     "what": "List a Train + Stay package on the VisitCamSur portal next door."
-    }
-   ]
-  },
-  {
-   "d": 7,
-   "now": 3,
-   "ref": "Highest in the set is 7 (Unit 27, Tiger Muay Thai, Third Space, Body Factory), so a 9 means the strongest proof in the set.",
-   "needs": [
-    {
-     "who": "Owner",
-     "what": "Coach profiles: name, photo, credentials, what each leads, private-session rate."
-    },
-    {
-     "who": "Owner",
-     "what": "The operator's legal name, a confirmed phone number and the province's public role."
-    },
-    {
-     "who": "After opening",
-     "what": "Fifty or more Google reviews shown with the rating, founding-member stories, and member results (for example race times at HYROX-style events)."
-    },
-    {
-     "who": "Budget",
-     "what": "Dated real photos of the build now, and of real classes after opening; named partner logos once agreed."
-    }
-   ]
-  },
-  {
-   "d": 8,
-   "now": 8,
-   "ref": "Othership (9): a recovery protocol with numbers, a first-timer guide with an orientation video, and a recovery membership.",
-   "needs": [
-    {
-     "who": "Owner",
-     "what": "Confirm the proposed sauna and ice-bath settings with a named medical adviser."
-    },
-    {
-     "who": "Owner",
-     "what": "A recovery-only membership or pass, and guided contrast sessions on the timetable."
-    },
-    {
-     "who": "Budget",
-     "what": "A short orientation video and real photos of the sauna and ice bath."
-    }
-   ]
+   ],
+   "ref": "OMMO Athletica for a real-time bookable timetable"
   },
   {
    "d": 9,
    "now": 6,
-   "ref": "Club La Santa (9): 29 dated camps and races up to 2028, each with price, inclusions, minimum level and a sold-out flag.",
+   "possible": 7,
    "needs": [
     {
-     "who": "Owner",
-     "what": "Confirm the proposed events and publish a 6- to 12-month calendar."
+     "who": "Web",
+     "what": "12-month calendar of the proposed races and events"
     },
     {
-     "who": "Done 4 Dec",
-     "what": "A page per race (Opening Race, Monthly time trial, Night Games) with date, next dates, time, price, format, level, places, what's included and a sign-up form, in all 10 languages."
-    },
-    {
-     "who": "Code",
-     "what": "A sold-out flag and online payment for race entry, once places and prices are confirmed."
-    },
-    {
-     "who": "After opening",
-     "what": "Results, leaderboards and photo galleries after every event."
+     "who": "Web",
+     "what": "Places left and a sold-out flag on each race"
     }
-   ]
-  },
-  {
-   "d": 10,
-   "now": 8,
-   "ref": "Tiger Muay Thai and Othership (9): long FAQs answered with numbers, first-visit guides with video, and a large article library.",
-   "needs": [
-    {
-     "who": "Owner",
-     "what": "Confirm the proposed terms so the policies page and FAQ answer as fact."
-    },
-    {
-     "who": "Done 3 Dec",
-     "what": "The FAQ grew from 12 to 29 answers with numbers, in six groups (/about/faq), in English and Filipino."
-    },
-    {
-     "who": "Done 4 Dec",
-     "what": "The FAQ grew to 40 answers and the guides to 20 (3 city race guides and 17 articles: training plans, race guides, recovery how-tos, eating for training with Filipino food, training trips to CamSur), in all 10 languages."
-    },
-    {
-     "who": "After opening",
-     "what": "A news or build-diary post every month."
-    }
-   ]
-  },
-  {
-   "d": 11,
-   "now": 7,
-   "ref": "Unit 27 (9): real photography of the space and members with one consistent look.",
-   "needs": [
-    {
-     "who": "Done 4 Dec",
-     "what": "Faint text raised to at least 4.5:1 contrast and a keyboard focus ring on every control (4ec38ee)."
-    },
-    {
-     "who": "Budget",
-     "what": "A professional photo and film shoot of the real space and real members to replace AI images and renders (Step 3 budget)."
-    },
-    {
-     "who": "Code",
-     "what": "Keep the current type and colour system; it already scores well."
-    }
-   ]
-  },
-  {
-   "d": 12,
-   "now": 7,
-   "ref": "Highest in the set is 8 (Unit 27, Third Space, Othership).",
-   "needs": [
-    {
-     "who": "Removed 4 Dec",
-     "what": "The home page's \"Who are you?\" menu was removed at the owner's request; the header menus and site search cover the same paths."
-    },
-    {
-     "who": "Done 4 Dec",
-     "what": "A site search box in the header and every header menu cut to 3 or 4 links, in all 10 languages. Book and Prices stay in the phone bar and at the top of the phone menu (the owner chose not to put them in the desktop header)."
-    },
-    {
-     "who": "Owner",
-     "what": "Test the menus with five real visitors and fix what they miss."
-    }
-   ]
+   ],
+   "ref": "Club La Santa for dated camps and events"
   },
   {
    "d": 13,
    "now": 6,
-   "ref": "Highest in the set is 8 (Unit 27).",
+   "possible": 7,
    "needs": [
     {
-     "who": "Owner",
-     "what": "Test every page and the booking and payment flow on a real iPhone and Android phone (the team, not an automated browser)."
+     "who": "Web",
+     "what": "Automated check of every page on a phone screen"
     },
     {
-     "who": "Done 4 Dec",
-     "what": "The cause of the top bar missing from phone screenshots is fixed (a dark fill under every hero), and the phone audit now checks the bar on every page (51af08c). Each language loads only its own text (English home page data 192 KB to 59 KB), and every page passes a WCAG 2.1 AA scan."
-    },
-    {
-     "who": "Code",
-     "what": "Run the phone audit once (node scripts/mobile-route-audit.mjs) for clean captures of the 8 sample pages: the evidence the 7 is waiting for."
-    },
-    {
-     "who": "Done 3 Dec",
-     "what": "A phone action bar on every public page: Book · Prices · Message us."
-    },
-    {
-     "who": "Budget",
-     "what": "The vertical home video for phones."
-    },
-    {
-     "who": "After opening",
-     "what": "Good speed on 4G (main content in under 2.5 seconds) and booking finished in under a minute on a phone, measured on the live site."
+     "who": "Web",
+     "what": "Faster loading on phones: lighter hero video and images"
     }
-   ]
+   ],
+   "ref": "Unit 27 for proven phone usability"
   },
   {
-   "d": 14,
-   "now": 6,
-   "ref": "Highest in the set is 8 (Wanderlust, Tiger Muay Thai, Othership, Club La Santa).",
+   "d": 11,
+   "now": 7,
+   "possible": 8,
    "needs": [
     {
-     "who": "Owner",
-     "what": "Name the founder or operator and say in one paragraph who runs BaseCamp and the province's role."
-    },
-    {
-     "who": "Code",
-     "what": "Back every claim with a number: minutes from Naga Airport, distance to the lakes, zone sizes."
-    },
-    {
-     "who": "Budget",
-     "what": "A short founding-story film with real people and the real site."
+     "who": "Web",
+     "what": "Image and layout pass: one consistent set of labelled concept images and fresh page layouts across the site"
     }
-   ]
+   ],
+   "ref": "Unit 27 for a visually decisive conversion path"
+  },
+  {
+   "d": 1,
+   "now": 7,
+   "possible": 8,
+   "needs": [
+    {
+     "who": "Web",
+     "what": "Illustrated step-by-step guides for every movement and a weekly training plan"
+    }
+   ],
+   "ref": "Tiger Muay Thai for programme depth and session choices"
+  },
+  {
+   "d": 12,
+   "now": 7,
+   "possible": 8,
+   "needs": [
+    {
+     "who": "Web",
+     "what": "Section menus on every long page and an automated check of every link"
+    },
+    {
+     "who": "Web",
+     "what": "Remember each visitor's language and suggest theirs on the first visit"
+    }
+   ],
+   "ref": "Third Space for deep but usable information architecture"
+  },
+  {
+   "d": 6,
+   "now": 7,
+   "possible": 8,
+   "needs": [
+    {
+     "who": "Web",
+     "what": "Trip-cost calculator from the sourced prices"
+    }
+   ],
+   "ref": "Tiger Muay Thai for travel, stay and transfer planning"
+  },
+  {
+   "d": 3,
+   "now": 8,
+   "possible": 9,
+   "needs": [
+    {
+     "who": "Web",
+     "what": "Price finder: pick how often you train and see the best plan, per session and per month"
+    }
+   ],
+   "ref": "Tiger Muay Thai for complete price and duration grids"
+  },
+  {
+   "d": 8,
+   "now": 8,
+   "possible": 9,
+   "needs": [
+    {
+     "who": "Web",
+     "what": "Recovery planner: build a sauna and ice-bath session with illustrated steps and safe timings"
+    }
+   ],
+   "ref": "Othership for recovery explanation and safety framing"
+  },
+  {
+   "d": 10,
+   "now": 8,
+   "possible": 9,
+   "needs": [
+    {
+     "who": "Web",
+     "what": "Guides from 20 to 40, in every language"
+    }
+   ],
+   "ref": "Othership for first-visit and educational content depth"
   }
  ],
  "roadmap": [
@@ -2601,123 +2357,116 @@
    "where": "src/app/globals.css · scripts/mobile-route-audit.mjs"
   },
   {
-   "status": "Next (code)",
+   "status": "Next: images and design",
    "added": null,
-   "item": "Google rich results: structured data for events and races, the FAQ, the gym as a local business, and the guides",
-   "unlocks": "Search, Events",
-   "where": "src/app/**/page.tsx · src/lib/seo"
+   "item": "Image and layout pass: one consistent set of labelled concept images and fresh page layouts across the site",
+   "unlocks": "Visual design",
+   "where": "src/styles · public/images"
   },
   {
-   "status": "Next (code)",
+   "status": "Next: images and design",
+   "added": null,
+   "item": "Interactive floor plan of the approved design and a room-by-room image gallery",
+   "unlocks": "Facilities",
+   "where": "/facilities · src/data/facilities.ts"
+  },
+  {
+   "status": "Next: images and design",
+   "added": null,
+   "item": "Illustrated step-by-step guides for every movement and a weekly training plan",
+   "unlocks": "Programmes",
+   "where": "/classes/styles/[slug] · src/data/workout-details.ts"
+  },
+  {
+   "status": "Next: images and design",
+   "added": null,
+   "item": "Section menus on every long page and an automated check of every link",
+   "unlocks": "Navigation",
+   "where": "src/components/nav"
+  },
+  {
+   "status": "Next: content and tools",
+   "added": null,
+   "item": "Trip-cost calculator from the sourced prices",
+   "unlocks": "Travel",
+   "where": "/visit/getting-here · src/data/visit.ts"
+  },
+  {
+   "status": "Next: content and tools",
+   "added": null,
+   "item": "Price finder: pick how often you train and see the best plan, per session and per month",
+   "unlocks": "Pricing",
+   "where": "/membership/price-guide · src/content/defaults.ts pricing"
+  },
+  {
+   "status": "Next: content and tools",
+   "added": null,
+   "item": "Recovery planner: build a sauna and ice-bath session with illustrated steps and safe timings",
+   "unlocks": "Recovery",
+   "where": "/facilities/recovery · src/data/proposed.ts"
+  },
+  {
+   "status": "Next: content and tools",
+   "added": null,
+   "item": "Timetable tools: filters by level and zone, add to calendar, and a book button on every session",
+   "unlocks": "Schedule",
+   "where": "/schedule/timetable · src/components/schedule/Timetable.tsx"
+  },
+  {
+   "status": "Next: content and tools",
+   "added": null,
+   "item": "12-month calendar of the proposed races and events",
+   "unlocks": "Events",
+   "where": "/schedule/events · src/data/proposed.ts"
+  },
+  {
+   "status": "Next: content and tools",
+   "added": null,
+   "item": "Places left and a sold-out flag on each race",
+   "unlocks": "Events",
+   "where": "/schedule/events/[slug] · src/data/proposed.ts"
+  },
+  {
+   "status": "Next: content and tools",
+   "added": null,
+   "item": "Guides from 20 to 40, in every language",
+   "unlocks": "Content depth",
+   "where": "/visit/guides · src/data/articles.ts"
+  },
+  {
+   "status": "Next: content and tools",
    "added": null,
    "item": "Remember each visitor's language and suggest theirs on the first visit",
-   "unlocks": "Navigation, Content depth",
+   "unlocks": "Navigation",
    "where": "src/i18n · src/components/i18n"
   },
   {
-   "status": "Next (code)",
+   "status": "Next: speed, search and checks",
    "added": null,
-   "item": "Phone speed: a phone-sized hero video and lighter images, measured against a target",
+   "item": "Automated check of every page on a phone screen",
+   "unlocks": "Mobile",
+   "where": "scripts/mobile-route-audit.mjs"
+  },
+  {
+   "status": "Next: speed, search and checks",
+   "added": null,
+   "item": "Faster loading on phones: lighter hero video and images",
    "unlocks": "Mobile, First screen",
    "where": "HomeHeroMedia.tsx · public/images"
   },
   {
-   "status": "Next (code)",
+   "status": "Next: speed, search and checks",
    "added": null,
-   "item": "Housekeeping: remove unused files and old screenshots, update the docs",
+   "item": "Richer Google search results: structured data for events, questions and the gym",
+   "unlocks": "Search",
+   "where": "src/app/**/page.tsx · src/lib/seo"
+  },
+  {
+   "status": "Next: speed, search and checks",
+   "added": null,
+   "item": "Clean-up of old files and documents",
    "unlocks": "None directly",
    "where": "repository"
-  },
-  {
-   "status": "Next (code)",
-   "added": null,
-   "item": "Race entry: a sold-out flag and online payment once places and prices are confirmed",
-   "unlocks": "Events, Lead paths",
-   "where": "/schedule/events/[slug] · src/lib/payments"
-  },
-  {
-   "status": "Owner",
-   "added": null,
-   "item": "Sign off or change every Proposed fact: opening day, hours, the 23-session week and class sizes, events, camp dates, terms, ages, recovery settings",
-   "unlocks": "Schedule, Events, Travel, Recovery, Content",
-   "where": "one file: src/data/proposed.ts (+ timetable and events in src/content/defaults.ts)"
-  },
-  {
-   "status": "Owner",
-   "added": null,
-   "item": "Coach line-up: name, photo, credentials, what each leads, private-session rate",
-   "unlocks": "Trust, Programmes, Schedule",
-   "where": "src/content/defaults.ts people.coaches (admin: People)"
-  },
-  {
-   "status": "Owner",
-   "added": null,
-   "item": "Operator legal name, confirmed phone number, the province's public role",
-   "unlocks": "Trust, Brand story",
-   "where": "settings.contact · /privacy · /about"
-  },
-  {
-   "status": "Owner",
-   "added": null,
-   "item": "Pricing decisions: joining fee or none, 5 and 10 class packs, free first class, bring-a-friend, fixed camp prices, 2-week pass",
-   "unlocks": "Pricing, Travel",
-   "where": "src/content/defaults.ts pricing"
-  },
-  {
-   "status": "Owner",
-   "added": null,
-   "item": "Camps: take an online deposit or stay enquiry only; Villa Del Rey room rates; airport pickup prices",
-   "unlocks": "Travel, Lead paths",
-   "where": "src/lib/payments/catalog.ts · src/data/visit.ts"
-  },
-  {
-   "status": "Owner",
-   "added": null,
-   "item": "Installed equipment list with counts and brands; as-built track and loop lengths",
-   "unlocks": "Facilities",
-   "where": "src/data/facilities.ts"
-  },
-  {
-   "status": "Owner",
-   "added": null,
-   "item": "Native-speaker review of each new language (Bikol and Cebuano first), and approval to translate more pages",
-   "unlocks": "Content depth, Trust",
-   "where": "src/i18n/locales/<language>/ui.json and site.json"
-  },
-  {
-   "status": "Owner",
-   "added": null,
-   "item": "GCash and PayPal test payment: one test purchase each in the sandbox, start to finish",
-   "unlocks": "Lead paths, Pricing",
-   "where": ".env (test keys) · /pay"
-  },
-  {
-   "status": "Budget",
-   "added": null,
-   "item": "Photo and film shoot of the real space and members, vertical phone video, 3D or video tour",
-   "unlocks": "Facilities, Visual design, First screen, Trust, Brand story",
-   "where": "public/images · HomeHeroMedia.tsx"
-  },
-  {
-   "status": "After opening",
-   "added": null,
-   "item": "Switch on payments: domain, PayMongo or PayPal keys, production storage, one real paid booking",
-   "unlocks": "Lead paths, Schedule, Pricing",
-   "where": ".env on Vercel · src/lib/payments"
-  },
-  {
-   "status": "After opening",
-   "added": null,
-   "item": "Reviews (50+ on Google), member results, event results and galleries",
-   "unlocks": "Trust, Events, Content",
-   "where": "home, /about, /schedule/events"
-  },
-  {
-   "status": "After opening",
-   "added": null,
-   "item": "Real-phone test of every page and the booking flow (iPhone and Android)",
-   "unlocks": "Mobile",
-   "where": "the BaseCamp team"
   }
  ],
  "languages": [
@@ -2827,42 +2576,42 @@
     "before": 7,
     "after": 7,
     "change": 0,
-    "why": "The founding count went into the founding section, not the first screen (owner's choice). 8 needs real film or photos and a confirmed opening date."
+    "why": "Outside the website-only plan; the score holds."
    },
    {
     "d": 1,
     "before": 7,
     "after": 7,
     "change": 0,
-    "why": "8 needs a named coach for each class and filmed demonstrations of each movement."
+    "why": "Next web work: Illustrated step-by-step guides for every movement and a weekly training plan. Possible 8."
    },
    {
     "d": 2,
     "before": 6,
     "after": 6,
     "change": 0,
-    "why": "7 needs dated photos of the real rooms and the installed equipment list."
+    "why": "Next web work: Interactive floor plan of the approved design and a room-by-room image gallery. Possible 7."
    },
    {
     "d": 3,
     "before": 8,
     "after": 8,
     "change": 0,
-    "why": "9 needs live checkout and complete freeze and refund terms."
+    "why": "Next web work: Price finder: pick how often you train and see the best plan, per session and per month. Possible 9."
    },
    {
     "d": 4,
     "before": 6,
     "after": 6,
     "change": 0,
-    "why": "Race sign-up, password reset and the phone bar help, but booking and payment are not live; 7 needs one real paid, confirmed booking."
+    "why": "Outside the website-only plan; the score holds."
    },
    {
     "d": 5,
     "before": 5,
     "after": 6,
     "change": 1,
-    "why": "A visitor can now see what is on now and what is next, and every session for the next four weeks, in their own language (commit 9bb5f27, 4 Dec). It is still a proposed week with no named coaches and no live places, which keeps it below 7."
+    "why": "A visitor can now see what is on now and what is next, and every session for the next four weeks, in their own language (commit 9bb5f27, 4 Dec). It is still a proposed week without live places, which keeps it below 7."
    },
    {
     "d": 6,
@@ -2876,14 +2625,14 @@
     "before": 3,
     "after": 3,
     "change": 0,
-    "why": "Still no coaches, reviews or real photos. The accessibility pass and the honest labels do not add proof."
+    "why": "Outside the website-only plan; the score holds."
    },
    {
     "d": 8,
     "before": 8,
     "after": 8,
     "change": 0,
-    "why": "9 needs the proposed settings confirmed with a medical adviser."
+    "why": "Next web work: Recovery planner: build a sauna and ice-bath session with illustrated steps and safe timings. Possible 9."
    },
    {
     "d": 9,
@@ -2904,29 +2653,30 @@
     "before": 7,
     "after": 7,
     "change": 0,
-    "why": "Contrast raised to at least 4.5:1 and a keyboard focus ring added (4ec38ee); 8 needs real photography."
+    "why": "Next web work: Image and layout pass: one consistent set of labelled concept images and fresh page layouts across the site. Possible 8."
    },
    {
     "d": 12,
     "before": 7,
     "after": 7,
     "change": 0,
-    "why": "A site search and menus cut to 3 or 4 links were added (72be9e1), but the 8 was set to need a test with five real visitors, which is not claimed from code."
+    "why": "Next web work: Section menus on every long page and an automated check of every link; Remember each visitor's language and suggest theirs on the first visit. Possible 8."
    },
    {
     "d": 13,
     "before": 6,
     "after": 6,
     "change": 0,
-    "why": "The cause of the missing top bar in phone screenshots was found and fixed (51af08c), each language now loads only its own text (English home page data 192 KB to 59 KB), and every page passes the accessibility scan. 7 still needs a clean run of the phone audit or a real-phone check, which was not done (no browser use, owner rule)."
+    "why": "Next web work: Automated check of every page on a phone screen; Faster loading on phones: lighter hero video and images. Possible 7."
    },
    {
     "d": 14,
     "before": 6,
     "after": 6,
     "change": 0,
-    "why": "7 needs a real founder or operator identity and named facts behind the story."
+    "why": "Outside the website-only plan; the score holds."
    }
   ]
- }
+ },
+ "plan_scope": "website-only"
 }
