@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "BaseCamp Site Benchmark",
-  "lede": "BaseCamp CamSur scores 98/150 on the code (last scored 4 December 2026), rank 6 of 13, level with Club La Santa, with 9 of 15 targets met. Since then, nine website updates have been built and are not yet re-scored. This page brings the earlier rounds and the 9 December update together: where the site stands, what each task changed, what comes next and which site each task copies.",
+  "lede": "BaseCamp CamSur scores 98/150 on the code (last scored 4 December 2026), rank 6 of 13, level with Club La Santa, with 9 of 15 targets met. Since then, nine website updates have been built and pushed to the dev and staging branches; they are not yet re-scored. This page brings the earlier rounds and the 9 December update together: where the site stands, what each task changed, what comes next and which site each task copies.",
   "run_note": "Code score, not a live score: BaseCamp is not deployed. Every round uses the same 1-10 anchors and the same competitor evidence, read on 1 December. Checked with type checks, lint, automatic tests, an accessibility scan of every built page and a production build; no browser or phone capture (owner rule)."
  },
  "dimensions": [
@@ -375,9 +375,10 @@
    "items": [
     "<strong>Score:</strong> 84 (1 Dec) to 94 (2 Dec, after the owner decisions) to 98/150 (4 Dec, after the 3 and 4 December work). Rank 8 to 6 of 13. Code score only.",
     "<strong>Done 2 to 4 December (dev and staging):</strong> proposed timetable, hours, events and policies; 10 languages; a page per race; founding places taken; site search; password reset; camp plans and airport times; 40 FAQ answers and 20 guides; automatic tests that run on every commit; accessibility; the phone action bar and top bar.",
-    "<strong>Built 9 December, not re-scored:</strong> the image and layout pass (on dev); members-only content, log-in before booking, camp dates behind log-in, the phone hero, the floor plan and room gallery, a weekly training plan on each class page, and timetable tools (committed, waiting for approval to push).",
+    "<strong>Done 9 December, on dev and staging (111e40f), not re-scored:</strong> the image and layout pass, members-only content, log-in before booking, camp dates behind log-in, the phone hero, the floor plan and room gallery, a weekly training plan on each class page, and timetable tools. Main is unchanged.",
     "<strong>Removed at the owner's request:</strong> the movement guides, the \"Pick your station\" table, the \"Who are you?\" section, the footer language and class lists, and the FAQ question numbers.",
-    "<strong>Scope:</strong> since 7 December the plan lists website work only."
+    "<strong>Scope:</strong> since 7 December the plan lists website work only.",
+    "<strong>Next:</strong> a re-rate, then search results, a phone check of every page and phone speed (plan in the Task list)."
    ]
   }
  },
@@ -397,7 +398,7 @@
    "target": 7,
    "now": "Start Here, Foundations, the group format, open gym and eight station pages explain level, a 45-60 minute length, intensity and structure.",
    "acts": [
-    "Built 9 Dec: a weekly training plan at three levels on each class page (members only) and a \"Where you'll train\" band. The movement guides and station table were removed (owner).",
+    "Done 9 Dec: a weekly training plan at three levels on each class page (members only) and a \"Where you'll train\" band. The movement guides and station table were removed (owner).",
     "Possible 8 once re-rated."
    ],
    "ref": "Tiger Muay Thai for programme depth and session choices"
@@ -407,7 +408,7 @@
    "target": 7,
    "now": "Measured areas, approved equipment counts, every concept image labelled and every room's status stated.",
    "acts": [
-    "Built 9 Dec: an interactive floor plan and a room-by-room gallery, the work the 7 needs. Not re-scored."
+    "Done 9 Dec: an interactive floor plan and a room-by-room gallery, the work the 7 needs. Not re-scored."
    ],
    "ref": "Third Space for facility proof and club-level specifications"
   },
@@ -435,7 +436,7 @@
    "target": 7,
    "now": "A proposed week of 23 sessions, On now / Next up, a 4-week view and proposed hours, in 10 languages.",
    "acts": [
-    "Built 9 Dec: one filter bar (discipline, time, level, zone), and Book and Add to calendar on every session.",
+    "Done 9 Dec: one filter bar (discipline, time, level, zone), and Book and Add to calendar on every session.",
     "Re-rate risk: the timetable now needs log-in."
    ],
    "ref": "OMMO Athletica for a real-time bookable timetable"
@@ -1433,6 +1434,16 @@
    "status": "Settled",
    "topic": "Movement guides and station table",
    "note": "9 Dec: the illustrated movement guides on the class pages and the 'Pick your station' table on /classes were removed."
+  },
+  {
+   "status": "Open",
+   "topic": "Price tools and log-in",
+   "note": "Most prices now need log-in. Should the price finder (task 27) and trip-cost calculator (task 29) be public or members-only?"
+  },
+  {
+   "status": "Open",
+   "topic": "Test payments",
+   "note": "GCash and PayPal test accounts are needed before task 1 can start."
   }
  ],
  "method": [
@@ -2045,7 +2056,7 @@
   {
    "n": "21",
    "task": "One image style and fresh layouts",
-   "status": "Done (dev)",
+   "status": "Done",
    "when": "9 Dec · 163034e",
    "refs": [
     [
@@ -2057,7 +2068,7 @@
   {
    "n": "22",
    "task": "Phone hero with one Join button",
-   "status": "Built, not pushed",
+   "status": "Done",
    "when": "9 Dec · 093a830",
    "refs": [
     [
@@ -2069,7 +2080,7 @@
   {
    "n": "23",
    "task": "Floor plan and room-by-room gallery",
-   "status": "Built, not pushed",
+   "status": "Done",
    "when": "9 Dec · 6dc5fd3",
    "refs": [
     [
@@ -2085,7 +2096,7 @@
   {
    "n": "24",
    "task": "Weekly training plan on each class page (movement guides removed, owner)",
-   "status": "Built, not pushed",
+   "status": "Done",
    "when": "9 Dec · 4e98dbd",
    "refs": [
     [
@@ -2101,7 +2112,7 @@
   {
    "n": "25",
    "task": "Timetable filters, Add to calendar, Book button",
-   "status": "Built, not pushed",
+   "status": "Done",
    "when": "9 Dec · 111e40f",
    "refs": [
     [
@@ -2220,28 +2231,28 @@
   {
    "n": "Owner",
    "task": "Members-only content: logged out, only tier prices, the founding offer, booking and launch promotions",
-   "status": "Built, not pushed",
+   "status": "Done",
    "when": "9 Dec · 7e676d7 to 395bd9a",
    "refs": []
   },
   {
    "n": "Owner",
    "task": "Log in before a booking request",
-   "status": "Built, not pushed",
+   "status": "Done",
    "when": "9 Dec · a8038ca",
    "refs": []
   },
   {
    "n": "Owner",
    "task": "Camp dates and plans behind log-in",
-   "status": "Built, not pushed",
+   "status": "Done",
    "when": "9 Dec · 4a6f3ac, 19c3a4e",
    "refs": []
   },
   {
    "n": "Owner",
    "task": "Home class strip and price guide fixes",
-   "status": "Done (dev)",
+   "status": "Done",
    "when": "9 Dec · 014fe15 to 0878e88",
    "refs": []
   },
